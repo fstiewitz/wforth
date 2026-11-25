@@ -1,0 +1,2 @@
+\ forth word sys-linux-setpriority
+: sys-linux-setpriority 141 linux3 ;

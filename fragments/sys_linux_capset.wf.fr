@@ -1,0 +1,2 @@
+\ forth word sys-linux-capset
+: sys-linux-capset 126 linux2 ;

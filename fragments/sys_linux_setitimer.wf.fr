@@ -1,0 +1,2 @@
+\ forth word sys-linux-setitimer
+: sys-linux-setitimer 38 linux3 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-splice
+: sys-linux-splice 275 linux6 ;

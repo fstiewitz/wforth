@@ -1,0 +1,2 @@
+\ forth word sys-linux-lseek
+: sys-linux-lseek 8 linux3 ;

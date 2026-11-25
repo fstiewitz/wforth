@@ -1,0 +1,2 @@
+\ forth word sys-linux-setgid
+: sys-linux-setgid 106 linux1 ;

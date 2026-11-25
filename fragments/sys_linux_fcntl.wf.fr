@@ -1,0 +1,2 @@
+\ forth word sys-linux-fcntl
+: sys-linux-fcntl 72 linux3 ;

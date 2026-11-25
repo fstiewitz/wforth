@@ -1,0 +1,2 @@
+\ forth word sys-linux-fdatasync
+: sys-linux-fdatasync 75 linux1 ;

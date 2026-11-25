@@ -1,0 +1,2 @@
+\ forth word sys-linux-openat
+: sys-linux-openat 257 linux4 ;

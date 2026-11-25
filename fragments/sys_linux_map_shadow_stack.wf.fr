@@ -1,0 +1,2 @@
+\ forth word sys-linux-map_shadow_stack
+: sys-linux-map_shadow_stack 453 linux3 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-process_vm_writev
+: sys-linux-process_vm_writev 311 linux6 ;

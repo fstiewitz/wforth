@@ -1,0 +1,2 @@
+\ forth word sys-linux-symlinkat
+: sys-linux-symlinkat 266 linux3 ;

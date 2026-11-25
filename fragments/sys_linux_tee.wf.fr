@@ -1,0 +1,2 @@
+\ forth word sys-linux-tee
+: sys-linux-tee 276 linux4 ;

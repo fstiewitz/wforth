@@ -1,0 +1,2 @@
+\ forth word sys-linux-fremovexattr
+: sys-linux-fremovexattr 199 linux2 ;

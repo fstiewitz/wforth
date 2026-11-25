@@ -1,0 +1,2 @@
+\ forth word sys-linux-msync
+: sys-linux-msync 26 linux3 ;

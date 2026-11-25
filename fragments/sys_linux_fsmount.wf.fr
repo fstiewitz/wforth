@@ -1,0 +1,2 @@
+\ forth word sys-linux-fsmount
+: sys-linux-fsmount 432 linux3 ;

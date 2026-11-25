@@ -1,0 +1,2 @@
+\ forth word sys-linux-gettid
+: sys-linux-gettid 186 linux0 ;

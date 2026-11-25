@@ -1,0 +1,2 @@
+\ forth word sys-linux-mincore
+: sys-linux-mincore 27 linux3 ;

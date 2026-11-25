@@ -1,0 +1,2 @@
+\ forth word sys-linux-listen
+: sys-linux-listen 50 linux2 ;

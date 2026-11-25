@@ -1,0 +1,2 @@
+\ forth word sys-linux-munlockall
+: sys-linux-munlockall 152 linux0 ;

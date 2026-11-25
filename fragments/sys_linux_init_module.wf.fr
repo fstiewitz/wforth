@@ -1,0 +1,2 @@
+\ forth word sys-linux-init_module
+: sys-linux-init_module 175 linux3 ;

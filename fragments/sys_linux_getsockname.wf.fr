@@ -1,0 +1,2 @@
+\ forth word sys-linux-getsockname
+: sys-linux-getsockname 51 linux3 ;

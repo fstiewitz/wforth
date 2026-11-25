@@ -1,0 +1,2 @@
+\ forth word sys-linux-mq_timedsend
+: sys-linux-mq_timedsend 242 linux5 ;

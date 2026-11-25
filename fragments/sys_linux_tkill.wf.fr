@@ -1,0 +1,2 @@
+\ forth word sys-linux-tkill
+: sys-linux-tkill 200 linux2 ;

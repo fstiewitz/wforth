@@ -1,0 +1,2 @@
+\ forth word sys-linux-dup3
+: sys-linux-dup3 292 linux3 ;

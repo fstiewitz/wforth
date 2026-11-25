@@ -1,0 +1,2 @@
+\ forth word sys-linux-fgetxattr
+: sys-linux-fgetxattr 193 linux4 ;

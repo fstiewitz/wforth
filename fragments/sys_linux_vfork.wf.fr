@@ -1,0 +1,2 @@
+\ forth word sys-linux-vfork
+: sys-linux-vfork 58 linux0 ;

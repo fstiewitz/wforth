@@ -1,0 +1,2 @@
+\ forth word sys-linux-chdir
+: sys-linux-chdir 80 linux1 ;

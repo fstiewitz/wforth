@@ -1,0 +1,2 @@
+\ forth word sys-linux-getresgid
+: sys-linux-getresgid 120 linux3 ;

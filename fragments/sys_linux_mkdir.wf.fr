@@ -1,0 +1,2 @@
+\ forth word sys-linux-mkdir
+: sys-linux-mkdir 83 linux2 ;

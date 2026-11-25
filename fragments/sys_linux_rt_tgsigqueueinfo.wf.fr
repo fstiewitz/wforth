@@ -1,0 +1,2 @@
+\ forth word sys-linux-rt_tgsigqueueinfo
+: sys-linux-rt_tgsigqueueinfo 297 linux4 ;

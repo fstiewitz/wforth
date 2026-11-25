@@ -1,0 +1,2 @@
+\ forth word sys-linux-execveat
+: sys-linux-execveat 322 linux5 ;

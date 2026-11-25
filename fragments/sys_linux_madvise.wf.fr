@@ -1,0 +1,2 @@
+\ forth word sys-linux-madvise
+: sys-linux-madvise 28 linux3 ;

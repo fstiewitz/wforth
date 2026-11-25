@@ -1,0 +1,2 @@
+\ forth word sys-linux-setxattr
+: sys-linux-setxattr 188 linux5 ;

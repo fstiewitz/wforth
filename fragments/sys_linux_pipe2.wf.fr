@@ -1,0 +1,2 @@
+\ forth word sys-linux-pipe2
+: sys-linux-pipe2 293 linux2 ;

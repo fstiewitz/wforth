@@ -1,0 +1,2 @@
+\ forth word sys-linux-ioctl
+: sys-linux-ioctl 16 linux3 ;

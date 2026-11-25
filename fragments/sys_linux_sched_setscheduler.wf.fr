@@ -1,0 +1,2 @@
+\ forth word sys-linux-sched_setscheduler
+: sys-linux-sched_setscheduler 144 linux3 ;

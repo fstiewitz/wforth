@@ -1,0 +1,2 @@
+\ forth word sys-linux-io_uring_register
+: sys-linux-io_uring_register 427 linux4 ;

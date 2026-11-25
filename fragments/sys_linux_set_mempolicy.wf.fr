@@ -1,0 +1,2 @@
+\ forth word sys-linux-set_mempolicy
+: sys-linux-set_mempolicy 238 linux3 ;

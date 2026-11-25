@@ -1,0 +1,2 @@
+\ forth word sys-linux-llistxattr
+: sys-linux-llistxattr 195 linux3 ;

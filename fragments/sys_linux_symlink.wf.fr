@@ -1,0 +1,2 @@
+\ forth word sys-linux-symlink
+: sys-linux-symlink 88 linux2 ;

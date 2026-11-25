@@ -1,0 +1,2 @@
+\ forth word sys-linux-setns
+: sys-linux-setns 308 linux2 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-shmdt
+: sys-linux-shmdt 67 linux1 ;

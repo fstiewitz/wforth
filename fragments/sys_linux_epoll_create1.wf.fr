@@ -1,0 +1,2 @@
+\ forth word sys-linux-epoll_create1
+: sys-linux-epoll_create1 291 linux1 ;

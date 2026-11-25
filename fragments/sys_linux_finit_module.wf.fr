@@ -1,0 +1,2 @@
+\ forth word sys-linux-finit_module
+: sys-linux-finit_module 313 linux3 ;

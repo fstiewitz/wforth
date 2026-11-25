@@ -1,0 +1,2 @@
+\ forth word sys-linux-fchmodat
+: sys-linux-fchmodat 268 linux3 ;

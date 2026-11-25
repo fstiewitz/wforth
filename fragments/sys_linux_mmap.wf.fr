@@ -1,0 +1,2 @@
+\ forth word sys-linux-mmap
+: sys-linux-mmap 9 linux6 ;

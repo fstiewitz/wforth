@@ -1,0 +1,2 @@
+\ forth word sys-linux-timer_create
+: sys-linux-timer_create 222 linux3 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-sendmmsg
+: sys-linux-sendmmsg 307 linux4 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-wait4
+: sys-linux-wait4 61 linux4 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-rseq
+: sys-linux-rseq 334 linux4 ;

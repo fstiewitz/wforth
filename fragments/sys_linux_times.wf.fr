@@ -1,0 +1,2 @@
+\ forth word sys-linux-times
+: sys-linux-times 100 linux1 ;

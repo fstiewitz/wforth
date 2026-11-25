@@ -1,0 +1,2 @@
+\ forth word sys-linux-mlockall
+: sys-linux-mlockall 151 linux1 ;

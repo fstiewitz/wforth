@@ -1,0 +1,2 @@
+\ forth word sys-linux-perf_event_open
+: sys-linux-perf_event_open 298 linux5 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-mount_setattr
+: sys-linux-mount_setattr 442 linux5 ;

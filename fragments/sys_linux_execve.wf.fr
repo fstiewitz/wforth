@@ -1,0 +1,2 @@
+\ forth word sys-linux-execve
+: sys-linux-execve 59 linux3 ;

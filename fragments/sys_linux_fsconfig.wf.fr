@@ -1,0 +1,2 @@
+\ forth word sys-linux-fsconfig
+: sys-linux-fsconfig 431 linux5 ;

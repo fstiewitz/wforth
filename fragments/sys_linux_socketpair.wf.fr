@@ -1,0 +1,2 @@
+\ forth word sys-linux-socketpair
+: sys-linux-socketpair 53 linux4 ;

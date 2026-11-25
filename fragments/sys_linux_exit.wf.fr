@@ -1,0 +1,2 @@
+\ forth word sys-linux-exit
+: sys-linux-exit 60 linux1 ;

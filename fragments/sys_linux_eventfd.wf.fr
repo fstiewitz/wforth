@@ -1,0 +1,2 @@
+\ forth word sys-linux-eventfd
+: sys-linux-eventfd 284 linux1 ;

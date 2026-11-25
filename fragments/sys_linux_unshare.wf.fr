@@ -1,0 +1,2 @@
+\ forth word sys-linux-unshare
+: sys-linux-unshare 272 linux1 ;

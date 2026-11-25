@@ -1,0 +1,2 @@
+\ forth word sys-linux-sethostname
+: sys-linux-sethostname 170 linux2 ;

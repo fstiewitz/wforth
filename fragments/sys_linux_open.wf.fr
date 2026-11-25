@@ -1,0 +1,2 @@
+\ forth word sys-linux-open
+: sys-linux-open 2 linux3 ;

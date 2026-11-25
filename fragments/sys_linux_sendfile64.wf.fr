@@ -1,0 +1,2 @@
+\ forth word sys-linux-sendfile64
+: sys-linux-sendfile64 40 linux4 ;

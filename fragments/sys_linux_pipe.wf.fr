@@ -1,0 +1,2 @@
+\ forth word sys-linux-pipe
+: sys-linux-pipe 22 linux1 ;

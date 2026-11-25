@@ -1,0 +1,2 @@
+\ forth word sys-linux-getsockopt
+: sys-linux-getsockopt 55 linux5 ;

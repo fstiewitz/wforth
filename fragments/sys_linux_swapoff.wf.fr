@@ -1,0 +1,2 @@
+\ forth word sys-linux-swapoff
+: sys-linux-swapoff 168 linux1 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-pidfd_getfd
+: sys-linux-pidfd_getfd 438 linux3 ;

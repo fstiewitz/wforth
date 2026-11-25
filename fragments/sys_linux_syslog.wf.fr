@@ -1,0 +1,2 @@
+\ forth word sys-linux-syslog
+: sys-linux-syslog 103 linux3 ;

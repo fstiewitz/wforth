@@ -1,0 +1,2 @@
+\ forth word sys-linux-sched_get_priority_max
+: sys-linux-sched_get_priority_max 146 linux1 ;

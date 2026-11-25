@@ -1,0 +1,2 @@
+\ forth word sys-linux-rt_sigaction
+: sys-linux-rt_sigaction 13 linux4 ;

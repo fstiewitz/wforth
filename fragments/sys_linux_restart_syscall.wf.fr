@@ -1,0 +1,2 @@
+\ forth word sys-linux-restart_syscall
+: sys-linux-restart_syscall 219 linux0 ;

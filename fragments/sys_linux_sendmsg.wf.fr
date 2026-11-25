@@ -1,0 +1,2 @@
+\ forth word sys-linux-sendmsg
+: sys-linux-sendmsg 46 linux3 ;

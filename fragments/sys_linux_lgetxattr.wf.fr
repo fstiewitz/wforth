@@ -1,0 +1,2 @@
+\ forth word sys-linux-lgetxattr
+: sys-linux-lgetxattr 192 linux4 ;

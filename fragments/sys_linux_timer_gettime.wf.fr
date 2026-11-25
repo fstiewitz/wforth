@@ -1,0 +1,2 @@
+\ forth word sys-linux-timer_gettime
+: sys-linux-timer_gettime 224 linux2 ;

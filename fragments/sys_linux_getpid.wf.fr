@@ -1,0 +1,2 @@
+\ forth word sys-linux-getpid
+: sys-linux-getpid 39 linux0 ;

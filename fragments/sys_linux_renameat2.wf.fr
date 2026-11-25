@@ -1,0 +1,2 @@
+\ forth word sys-linux-renameat2
+: sys-linux-renameat2 316 linux5 ;

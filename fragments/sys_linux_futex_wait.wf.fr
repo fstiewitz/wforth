@@ -1,0 +1,2 @@
+\ forth word sys-linux-futex_wait
+: sys-linux-futex_wait 455 linux6 ;

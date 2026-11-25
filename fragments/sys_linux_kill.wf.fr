@@ -1,0 +1,2 @@
+\ forth word sys-linux-kill
+: sys-linux-kill 62 linux2 ;

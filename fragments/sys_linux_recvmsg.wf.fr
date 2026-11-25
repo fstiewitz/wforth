@@ -1,0 +1,2 @@
+\ forth word sys-linux-recvmsg
+: sys-linux-recvmsg 47 linux3 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-file_getattr
+: sys-linux-file_getattr 468 linux5 ;

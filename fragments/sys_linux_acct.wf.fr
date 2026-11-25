@@ -1,0 +1,2 @@
+\ forth word sys-linux-acct
+: sys-linux-acct 163 linux1 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-kcmp
+: sys-linux-kcmp 312 linux5 ;

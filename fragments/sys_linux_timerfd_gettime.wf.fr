@@ -1,0 +1,2 @@
+\ forth word sys-linux-timerfd_gettime
+: sys-linux-timerfd_gettime 287 linux2 ;

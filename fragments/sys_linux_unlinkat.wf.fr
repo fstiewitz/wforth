@@ -1,0 +1,2 @@
+\ forth word sys-linux-unlinkat
+: sys-linux-unlinkat 263 linux3 ;

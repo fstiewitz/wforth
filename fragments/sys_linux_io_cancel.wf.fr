@@ -1,0 +1,2 @@
+\ forth word sys-linux-io_cancel
+: sys-linux-io_cancel 210 linux3 ;

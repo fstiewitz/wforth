@@ -1,0 +1,2 @@
+\ forth word sys-linux-chmod
+: sys-linux-chmod 90 linux2 ;

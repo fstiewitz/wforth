@@ -1,0 +1,2 @@
+\ forth word sys-linux-pread64
+: sys-linux-pread64 17 linux4 ;

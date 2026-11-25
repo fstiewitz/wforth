@@ -1,0 +1,2 @@
+\ forth word sys-linux-iopl
+: sys-linux-iopl 172 linux1 ;

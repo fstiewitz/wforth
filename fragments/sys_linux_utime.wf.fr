@@ -1,0 +1,2 @@
+\ forth word sys-linux-utime
+: sys-linux-utime 132 linux2 ;

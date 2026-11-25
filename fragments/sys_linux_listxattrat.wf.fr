@@ -1,0 +1,2 @@
+\ forth word sys-linux-listxattrat
+: sys-linux-listxattrat 465 linux5 ;

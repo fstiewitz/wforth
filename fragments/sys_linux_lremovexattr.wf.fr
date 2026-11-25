@@ -1,0 +1,2 @@
+\ forth word sys-linux-lremovexattr
+: sys-linux-lremovexattr 198 linux2 ;

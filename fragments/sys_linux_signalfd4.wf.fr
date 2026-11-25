@@ -1,0 +1,2 @@
+\ forth word sys-linux-signalfd4
+: sys-linux-signalfd4 289 linux4 ;

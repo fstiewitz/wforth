@@ -1,0 +1,2 @@
+\ forth word sys-linux-inotify_init
+: sys-linux-inotify_init 253 linux0 ;

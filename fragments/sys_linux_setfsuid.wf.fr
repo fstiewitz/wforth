@@ -1,0 +1,2 @@
+\ forth word sys-linux-setfsuid
+: sys-linux-setfsuid 122 linux1 ;

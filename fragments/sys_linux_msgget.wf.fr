@@ -1,0 +1,2 @@
+\ forth word sys-linux-msgget
+: sys-linux-msgget 68 linux2 ;

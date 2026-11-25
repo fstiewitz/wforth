@@ -1,0 +1,2 @@
+\ forth word sys-linux-kexec_file_load
+: sys-linux-kexec_file_load 320 linux5 ;

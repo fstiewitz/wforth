@@ -1,0 +1,2 @@
+\ forth word sys-linux-capget
+: sys-linux-capget 125 linux2 ;

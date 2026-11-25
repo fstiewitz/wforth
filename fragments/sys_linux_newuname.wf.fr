@@ -1,0 +1,2 @@
+\ forth word sys-linux-newuname
+: sys-linux-newuname 63 linux1 ;

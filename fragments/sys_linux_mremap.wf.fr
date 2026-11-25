@@ -1,0 +1,2 @@
+\ forth word sys-linux-mremap
+: sys-linux-mremap 25 linux5 ;

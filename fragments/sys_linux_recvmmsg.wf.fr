@@ -1,0 +1,2 @@
+\ forth word sys-linux-recvmmsg
+: sys-linux-recvmmsg 299 linux5 ;

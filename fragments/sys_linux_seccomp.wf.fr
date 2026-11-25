@@ -1,0 +1,2 @@
+\ forth word sys-linux-seccomp
+: sys-linux-seccomp 317 linux3 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-bind
+: sys-linux-bind 49 linux3 ;

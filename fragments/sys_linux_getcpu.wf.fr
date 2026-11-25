@@ -1,0 +1,2 @@
+\ forth word sys-linux-getcpu
+: sys-linux-getcpu 309 linux3 ;

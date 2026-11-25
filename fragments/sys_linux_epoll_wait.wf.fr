@@ -1,0 +1,2 @@
+\ forth word sys-linux-epoll_wait
+: sys-linux-epoll_wait 232 linux4 ;

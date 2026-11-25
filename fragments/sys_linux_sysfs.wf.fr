@@ -1,0 +1,2 @@
+\ forth word sys-linux-sysfs
+: sys-linux-sysfs 139 linux3 ;

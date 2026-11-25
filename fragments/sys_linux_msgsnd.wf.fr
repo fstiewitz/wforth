@@ -1,0 +1,2 @@
+\ forth word sys-linux-msgsnd
+: sys-linux-msgsnd 69 linux4 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-faccessat2
+: sys-linux-faccessat2 439 linux4 ;

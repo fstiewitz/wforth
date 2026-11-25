@@ -1,0 +1,2 @@
+\ forth word sys-linux-keyctl
+: sys-linux-keyctl 250 linux5 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-inotify_rm_watch
+: sys-linux-inotify_rm_watch 255 linux2 ;

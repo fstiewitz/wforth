@@ -1,0 +1,2 @@
+\ forth word sys-linux-fchown
+: sys-linux-fchown 93 linux3 ;

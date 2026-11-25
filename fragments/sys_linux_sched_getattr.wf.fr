@@ -1,0 +1,2 @@
+\ forth word sys-linux-sched_getattr
+: sys-linux-sched_getattr 315 linux4 ;

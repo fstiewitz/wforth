@@ -1,0 +1,2 @@
+\ forth word sys-linux-getpgrp
+: sys-linux-getpgrp 111 linux0 ;

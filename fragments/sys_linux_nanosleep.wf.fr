@@ -1,0 +1,2 @@
+\ forth word sys-linux-nanosleep
+: sys-linux-nanosleep 35 linux2 ;

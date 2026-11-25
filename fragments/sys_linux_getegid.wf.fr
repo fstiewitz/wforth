@@ -1,0 +1,2 @@
+\ forth word sys-linux-getegid
+: sys-linux-getegid 108 linux0 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-cachestat
+: sys-linux-cachestat 451 linux4 ;

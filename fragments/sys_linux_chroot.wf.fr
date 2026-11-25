@@ -1,0 +1,2 @@
+\ forth word sys-linux-chroot
+: sys-linux-chroot 161 linux1 ;

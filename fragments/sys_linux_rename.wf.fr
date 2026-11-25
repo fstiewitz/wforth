@@ -1,0 +1,2 @@
+\ forth word sys-linux-rename
+: sys-linux-rename 82 linux2 ;

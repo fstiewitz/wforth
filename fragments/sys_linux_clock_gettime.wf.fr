@@ -1,0 +1,2 @@
+\ forth word sys-linux-clock_gettime
+: sys-linux-clock_gettime 228 linux2 ;

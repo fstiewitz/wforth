@@ -1,0 +1,2 @@
+\ forth word sys-linux-setgroups
+: sys-linux-setgroups 116 linux2 ;

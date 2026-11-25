@@ -1,0 +1,2 @@
+\ forth word sys-linux-writev
+: sys-linux-writev 20 linux3 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-chown
+: sys-linux-chown 92 linux3 ;

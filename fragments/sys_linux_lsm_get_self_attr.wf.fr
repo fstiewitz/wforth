@@ -1,0 +1,2 @@
+\ forth word sys-linux-lsm_get_self_attr
+: sys-linux-lsm_get_self_attr 459 linux4 ;

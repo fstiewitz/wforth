@@ -1,0 +1,2 @@
+\ forth word sys-linux-set_mempolicy_home_node
+: sys-linux-set_mempolicy_home_node 450 linux4 ;

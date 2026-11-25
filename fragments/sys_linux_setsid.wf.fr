@@ -1,0 +1,2 @@
+\ forth word sys-linux-setsid
+: sys-linux-setsid 112 linux0 ;

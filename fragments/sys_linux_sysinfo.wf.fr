@@ -1,0 +1,2 @@
+\ forth word sys-linux-sysinfo
+: sys-linux-sysinfo 99 linux1 ;

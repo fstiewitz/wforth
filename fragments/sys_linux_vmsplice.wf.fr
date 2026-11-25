@@ -1,0 +1,2 @@
+\ forth word sys-linux-vmsplice
+: sys-linux-vmsplice 278 linux4 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-request_key
+: sys-linux-request_key 249 linux4 ;

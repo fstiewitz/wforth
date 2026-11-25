@@ -1,0 +1,2 @@
+\ forth word sys-linux-mknod
+: sys-linux-mknod 133 linux3 ;

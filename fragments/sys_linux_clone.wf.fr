@@ -1,0 +1,2 @@
+\ forth word sys-linux-clone
+: sys-linux-clone 56 linux5 ;

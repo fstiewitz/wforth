@@ -1,0 +1,2 @@
+\ forth word sys-linux-quotactl
+: sys-linux-quotactl 179 linux4 ;

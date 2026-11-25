@@ -1,0 +1,2 @@
+\ forth word sys-linux-newfstat
+: sys-linux-newfstat 5 linux2 ;

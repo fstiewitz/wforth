@@ -1,0 +1,2 @@
+\ forth word sys-linux-umount
+: sys-linux-umount 166 linux2 ;

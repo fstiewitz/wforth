@@ -1,0 +1,2 @@
+\ forth word sys-linux-renameat
+: sys-linux-renameat 264 linux4 ;

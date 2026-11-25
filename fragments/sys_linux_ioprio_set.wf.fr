@@ -1,0 +1,2 @@
+\ forth word sys-linux-ioprio_set
+: sys-linux-ioprio_set 251 linux3 ;

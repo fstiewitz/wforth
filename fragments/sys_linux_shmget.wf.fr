@@ -1,0 +1,2 @@
+\ forth word sys-linux-shmget
+: sys-linux-shmget 29 linux3 ;

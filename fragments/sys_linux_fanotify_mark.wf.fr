@@ -1,0 +1,2 @@
+\ forth word sys-linux-fanotify_mark
+: sys-linux-fanotify_mark 301 linux5 ;

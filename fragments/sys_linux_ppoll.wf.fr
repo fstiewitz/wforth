@@ -1,0 +1,2 @@
+\ forth word sys-linux-ppoll
+: sys-linux-ppoll 271 linux5 ;

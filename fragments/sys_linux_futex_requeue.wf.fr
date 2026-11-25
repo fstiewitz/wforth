@@ -1,0 +1,2 @@
+\ forth word sys-linux-futex_requeue
+: sys-linux-futex_requeue 456 linux4 ;

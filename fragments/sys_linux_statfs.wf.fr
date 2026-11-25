@@ -1,0 +1,2 @@
+\ forth word sys-linux-statfs
+: sys-linux-statfs 137 linux2 ;

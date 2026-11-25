@@ -1,0 +1,2 @@
+\ forth word sys-linux-rt_sigpending
+: sys-linux-rt_sigpending 127 linux2 ;

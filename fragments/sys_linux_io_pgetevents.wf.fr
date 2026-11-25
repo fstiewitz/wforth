@@ -1,0 +1,2 @@
+\ forth word sys-linux-io_pgetevents
+: sys-linux-io_pgetevents 333 linux6 ;

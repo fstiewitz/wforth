@@ -1,0 +1,2 @@
+\ forth word sys-linux-pwritev2
+: sys-linux-pwritev2 328 linux6 ;

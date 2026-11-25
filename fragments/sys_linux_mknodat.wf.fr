@@ -1,0 +1,2 @@
+\ forth word sys-linux-mknodat
+: sys-linux-mknodat 259 linux4 ;

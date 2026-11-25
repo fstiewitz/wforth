@@ -1,0 +1,2 @@
+\ forth word sys-linux-close_range
+: sys-linux-close_range 436 linux3 ;

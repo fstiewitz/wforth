@@ -1,0 +1,2 @@
+\ forth word sys-linux-semop
+: sys-linux-semop 65 linux3 ;

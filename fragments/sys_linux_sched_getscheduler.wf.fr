@@ -1,0 +1,2 @@
+\ forth word sys-linux-sched_getscheduler
+: sys-linux-sched_getscheduler 145 linux1 ;

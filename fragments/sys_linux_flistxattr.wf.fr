@@ -1,0 +1,2 @@
+\ forth word sys-linux-flistxattr
+: sys-linux-flistxattr 196 linux3 ;

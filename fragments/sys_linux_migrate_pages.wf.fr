@@ -1,0 +1,2 @@
+\ forth word sys-linux-migrate_pages
+: sys-linux-migrate_pages 256 linux4 ;

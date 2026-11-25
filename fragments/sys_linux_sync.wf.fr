@@ -1,0 +1,2 @@
+\ forth word sys-linux-sync
+: sys-linux-sync 162 linux0 ;

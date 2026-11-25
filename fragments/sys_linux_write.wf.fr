@@ -1,0 +1,2 @@
+\ forth word sys-linux-write
+: sys-linux-write 1 linux3 ;

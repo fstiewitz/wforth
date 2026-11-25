@@ -1,0 +1,2 @@
+\ forth word sys-linux-sigaltstack
+: sys-linux-sigaltstack 131 linux2 ;

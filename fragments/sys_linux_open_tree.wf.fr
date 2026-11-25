@@ -1,0 +1,2 @@
+\ forth word sys-linux-open_tree
+: sys-linux-open_tree 428 linux3 ;

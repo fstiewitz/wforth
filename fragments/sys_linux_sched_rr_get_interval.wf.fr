@@ -1,0 +1,2 @@
+\ forth word sys-linux-sched_rr_get_interval
+: sys-linux-sched_rr_get_interval 148 linux2 ;

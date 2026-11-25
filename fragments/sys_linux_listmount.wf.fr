@@ -1,0 +1,2 @@
+\ forth word sys-linux-listmount
+: sys-linux-listmount 458 linux4 ;

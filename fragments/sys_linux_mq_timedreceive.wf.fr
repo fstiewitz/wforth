@@ -1,0 +1,2 @@
+\ forth word sys-linux-mq_timedreceive
+: sys-linux-mq_timedreceive 243 linux5 ;

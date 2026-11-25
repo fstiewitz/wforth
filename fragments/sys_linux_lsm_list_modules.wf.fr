@@ -1,0 +1,2 @@
+\ forth word sys-linux-lsm_list_modules
+: sys-linux-lsm_list_modules 461 linux3 ;

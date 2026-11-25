@@ -1,0 +1,2 @@
+\ forth word sys-linux-io_setup
+: sys-linux-io_setup 206 linux2 ;

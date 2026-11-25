@@ -1,0 +1,2 @@
+\ forth word sys-linux-faccessat
+: sys-linux-faccessat 269 linux3 ;

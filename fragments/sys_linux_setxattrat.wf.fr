@@ -1,0 +1,2 @@
+\ forth word sys-linux-setxattrat
+: sys-linux-setxattrat 463 linux6 ;

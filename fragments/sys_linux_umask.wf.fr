@@ -1,0 +1,2 @@
+\ forth word sys-linux-umask
+: sys-linux-umask 95 linux1 ;

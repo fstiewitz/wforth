@@ -1,0 +1,2 @@
+\ forth word sys-linux-geteuid
+: sys-linux-geteuid 107 linux0 ;

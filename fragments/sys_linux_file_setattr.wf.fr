@@ -1,0 +1,2 @@
+\ forth word sys-linux-file_setattr
+: sys-linux-file_setattr 469 linux5 ;

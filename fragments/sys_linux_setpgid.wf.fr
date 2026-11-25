@@ -1,0 +1,2 @@
+\ forth word sys-linux-setpgid
+: sys-linux-setpgid 109 linux2 ;

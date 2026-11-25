@@ -1,0 +1,2 @@
+\ forth word sys-linux-fchmodat2
+: sys-linux-fchmodat2 452 linux4 ;

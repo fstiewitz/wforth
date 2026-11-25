@@ -1,0 +1,2 @@
+\ forth word sys-linux-getxattr
+: sys-linux-getxattr 191 linux4 ;

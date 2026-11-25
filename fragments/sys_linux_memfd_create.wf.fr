@@ -1,0 +1,2 @@
+\ forth word sys-linux-memfd_create
+: sys-linux-memfd_create 319 linux2 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-getrandom
+: sys-linux-getrandom 318 linux3 ;

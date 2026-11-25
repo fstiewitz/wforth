@@ -1,0 +1,2 @@
+\ forth word sys-linux-munlock
+: sys-linux-munlock 150 linux2 ;

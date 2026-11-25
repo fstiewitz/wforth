@@ -1,0 +1,2 @@
+\ forth word sys-linux-getdents
+: sys-linux-getdents 78 linux3 ;

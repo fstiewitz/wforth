@@ -1,0 +1,2 @@
+\ forth word sys-linux-readlinkat
+: sys-linux-readlinkat 267 linux4 ;

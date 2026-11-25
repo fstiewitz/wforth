@@ -1,0 +1,2 @@
+\ forth word sys-linux-futex_wake
+: sys-linux-futex_wake 454 linux4 ;

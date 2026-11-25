@@ -1,0 +1,2 @@
+\ forth word sys-linux-fanotify_init
+: sys-linux-fanotify_init 300 linux2 ;

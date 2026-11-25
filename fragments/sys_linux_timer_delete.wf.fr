@@ -1,0 +1,2 @@
+\ forth word sys-linux-timer_delete
+: sys-linux-timer_delete 226 linux1 ;

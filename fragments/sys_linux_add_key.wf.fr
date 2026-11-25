@@ -1,0 +1,2 @@
+\ forth word sys-linux-add_key
+: sys-linux-add_key 248 linux5 ;

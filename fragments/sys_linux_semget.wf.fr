@@ -1,0 +1,2 @@
+\ forth word sys-linux-semget
+: sys-linux-semget 64 linux3 ;

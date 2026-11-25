@@ -1,0 +1,2 @@
+\ forth word sys-linux-ioperm
+: sys-linux-ioperm 173 linux3 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-mprotect
+: sys-linux-mprotect 10 linux3 ;

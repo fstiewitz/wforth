@@ -1,0 +1,2 @@
+\ forth word sys-linux-lsm_set_self_attr
+: sys-linux-lsm_set_self_attr 460 linux4 ;

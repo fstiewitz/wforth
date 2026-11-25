@@ -1,0 +1,2 @@
+\ forth word sys-linux-getpriority
+: sys-linux-getpriority 140 linux2 ;

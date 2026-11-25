@@ -1,0 +1,2 @@
+\ forth word sys-linux-fork
+: sys-linux-fork 57 linux0 ;

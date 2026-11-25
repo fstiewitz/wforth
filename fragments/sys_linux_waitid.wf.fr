@@ -1,0 +1,2 @@
+\ forth word sys-linux-waitid
+: sys-linux-waitid 247 linux5 ;

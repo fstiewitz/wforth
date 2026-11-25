@@ -1,0 +1,2 @@
+\ forth word sys-linux-mq_open
+: sys-linux-mq_open 240 linux4 ;

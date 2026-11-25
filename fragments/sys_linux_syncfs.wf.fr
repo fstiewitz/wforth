@@ -1,0 +1,2 @@
+\ forth word sys-linux-syncfs
+: sys-linux-syncfs 306 linux1 ;

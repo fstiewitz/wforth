@@ -1,0 +1,2 @@
+\ forth word sys-linux-fstatfs
+: sys-linux-fstatfs 138 linux2 ;

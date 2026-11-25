@@ -1,0 +1,2 @@
+\ forth word sys-linux-time
+: sys-linux-time 201 linux1 ;

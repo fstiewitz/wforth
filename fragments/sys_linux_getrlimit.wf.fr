@@ -1,0 +1,2 @@
+\ forth word sys-linux-getrlimit
+: sys-linux-getrlimit 97 linux2 ;

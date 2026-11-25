@@ -1,0 +1,2 @@
+\ forth word sys-linux-ftruncate
+: sys-linux-ftruncate 77 linux2 ;

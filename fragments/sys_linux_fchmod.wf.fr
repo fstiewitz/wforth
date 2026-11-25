@@ -1,0 +1,2 @@
+\ forth word sys-linux-fchmod
+: sys-linux-fchmod 91 linux2 ;

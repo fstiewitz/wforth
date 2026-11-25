@@ -1,0 +1,2 @@
+\ forth word sys-linux-membarrier
+: sys-linux-membarrier 324 linux3 ;

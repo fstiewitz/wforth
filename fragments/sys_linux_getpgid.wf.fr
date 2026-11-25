@@ -1,0 +1,2 @@
+\ forth word sys-linux-getpgid
+: sys-linux-getpgid 121 linux1 ;

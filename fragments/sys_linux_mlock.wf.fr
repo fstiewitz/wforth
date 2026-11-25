@@ -1,0 +1,2 @@
+\ forth word sys-linux-mlock
+: sys-linux-mlock 149 linux2 ;

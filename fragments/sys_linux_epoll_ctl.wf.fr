@@ -1,0 +1,2 @@
+\ forth word sys-linux-epoll_ctl
+: sys-linux-epoll_ctl 233 linux4 ;

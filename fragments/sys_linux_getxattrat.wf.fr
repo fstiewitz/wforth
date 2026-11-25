@@ -1,0 +1,2 @@
+\ forth word sys-linux-getxattrat
+: sys-linux-getxattrat 464 linux6 ;

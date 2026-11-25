@@ -1,0 +1,2 @@
+\ forth word sys-linux-prlimit64
+: sys-linux-prlimit64 302 linux4 ;

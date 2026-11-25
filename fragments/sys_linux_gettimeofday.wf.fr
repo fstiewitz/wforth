@@ -1,0 +1,2 @@
+\ forth word sys-linux-gettimeofday
+: sys-linux-gettimeofday 96 linux2 ;

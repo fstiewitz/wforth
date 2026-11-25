@@ -1,0 +1,2 @@
+\ forth word sys-linux-creat
+: sys-linux-creat 85 linux2 ;

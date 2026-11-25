@@ -1,0 +1,2 @@
+\ forth word sys-linux-getgroups
+: sys-linux-getgroups 115 linux2 ;

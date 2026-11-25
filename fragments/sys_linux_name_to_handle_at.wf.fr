@@ -1,0 +1,2 @@
+\ forth word sys-linux-name_to_handle_at
+: sys-linux-name_to_handle_at 303 linux5 ;

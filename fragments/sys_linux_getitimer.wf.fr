@@ -1,0 +1,2 @@
+\ forth word sys-linux-getitimer
+: sys-linux-getitimer 36 linux2 ;

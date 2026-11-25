@@ -1,0 +1,2 @@
+\ forth word sys-linux-connect
+: sys-linux-connect 42 linux3 ;

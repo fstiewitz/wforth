@@ -1,0 +1,2 @@
+\ forth word sys-linux-epoll_pwait2
+: sys-linux-epoll_pwait2 441 linux6 ;

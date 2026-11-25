@@ -1,0 +1,2 @@
+\ forth word sys-linux-preadv2
+: sys-linux-preadv2 327 linux6 ;

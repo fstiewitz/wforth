@@ -1,0 +1,2 @@
+\ forth word sys-linux-poll
+: sys-linux-poll 7 linux3 ;

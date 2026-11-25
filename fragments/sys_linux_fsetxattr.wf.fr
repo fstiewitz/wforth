@@ -1,0 +1,2 @@
+\ forth word sys-linux-fsetxattr
+: sys-linux-fsetxattr 190 linux5 ;

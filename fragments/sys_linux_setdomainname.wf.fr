@@ -1,0 +1,2 @@
+\ forth word sys-linux-setdomainname
+: sys-linux-setdomainname 171 linux2 ;

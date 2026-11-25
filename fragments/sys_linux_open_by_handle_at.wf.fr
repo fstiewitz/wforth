@@ -1,0 +1,2 @@
+\ forth word sys-linux-open_by_handle_at
+: sys-linux-open_by_handle_at 304 linux3 ;

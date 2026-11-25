@@ -1,0 +1,2 @@
+\ forth word sys-linux-semctl
+: sys-linux-semctl 66 linux4 ;

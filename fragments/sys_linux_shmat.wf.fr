@@ -1,0 +1,2 @@
+\ forth word sys-linux-shmat
+: sys-linux-shmat 30 linux3 ;

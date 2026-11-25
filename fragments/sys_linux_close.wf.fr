@@ -1,0 +1,2 @@
+\ forth word sys-linux-close
+: sys-linux-close 3 linux1 ;

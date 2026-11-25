@@ -1,0 +1,2 @@
+\ forth word sys-linux-setresuid
+: sys-linux-setresuid 117 linux3 ;

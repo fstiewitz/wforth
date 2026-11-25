@@ -1,0 +1,2 @@
+\ forth word sys-linux-arch_prctl
+: sys-linux-arch_prctl 158 linux2 ;

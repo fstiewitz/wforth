@@ -1,0 +1,2 @@
+\ forth word sys-linux-fchdir
+: sys-linux-fchdir 81 linux1 ;

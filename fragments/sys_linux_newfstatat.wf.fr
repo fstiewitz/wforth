@@ -1,0 +1,2 @@
+\ forth word sys-linux-newfstatat
+: sys-linux-newfstatat 262 linux4 ;

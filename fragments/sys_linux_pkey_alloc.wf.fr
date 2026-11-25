@@ -1,0 +1,2 @@
+\ forth word sys-linux-pkey_alloc
+: sys-linux-pkey_alloc 330 linux2 ;

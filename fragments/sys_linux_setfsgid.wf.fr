@@ -1,0 +1,2 @@
+\ forth word sys-linux-setfsgid
+: sys-linux-setfsgid 123 linux1 ;

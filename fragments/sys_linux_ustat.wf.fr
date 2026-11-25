@@ -1,0 +1,2 @@
+\ forth word sys-linux-ustat
+: sys-linux-ustat 136 linux2 ;

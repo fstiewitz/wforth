@@ -1,0 +1,2 @@
+\ forth word sys-linux-clock_settime
+: sys-linux-clock_settime 227 linux2 ;

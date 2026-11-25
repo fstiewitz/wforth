@@ -1,0 +1,2 @@
+\ forth word sys-linux-swapon
+: sys-linux-swapon 167 linux2 ;

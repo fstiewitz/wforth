@@ -1,0 +1,2 @@
+\ forth word sys-linux-msgctl
+: sys-linux-msgctl 71 linux3 ;

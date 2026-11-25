@@ -1,0 +1,2 @@
+\ forth word sys-linux-mkdirat
+: sys-linux-mkdirat 258 linux3 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-timer_getoverrun
+: sys-linux-timer_getoverrun 225 linux1 ;

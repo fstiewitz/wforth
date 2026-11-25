@@ -1,0 +1,2 @@
+\ forth word sys-linux-readahead
+: sys-linux-readahead 187 linux3 ;

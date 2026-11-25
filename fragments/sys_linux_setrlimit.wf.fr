@@ -1,0 +1,2 @@
+\ forth word sys-linux-setrlimit
+: sys-linux-setrlimit 160 linux2 ;

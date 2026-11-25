@@ -1,0 +1,2 @@
+\ forth word sys-linux-getcwd
+: sys-linux-getcwd 79 linux2 ;

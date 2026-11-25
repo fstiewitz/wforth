@@ -1,0 +1,2 @@
+\ forth word sys-linux-readv
+: sys-linux-readv 19 linux3 ;

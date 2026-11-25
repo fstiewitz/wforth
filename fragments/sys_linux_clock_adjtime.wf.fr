@@ -1,0 +1,2 @@
+\ forth word sys-linux-clock_adjtime
+: sys-linux-clock_adjtime 305 linux2 ;

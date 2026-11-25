@@ -1,0 +1,2 @@
+\ forth word sys-linux-process_mrelease
+: sys-linux-process_mrelease 448 linux2 ;

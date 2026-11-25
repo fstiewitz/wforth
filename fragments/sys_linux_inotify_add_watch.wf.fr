@@ -1,0 +1,2 @@
+\ forth word sys-linux-inotify_add_watch
+: sys-linux-inotify_add_watch 254 linux3 ;

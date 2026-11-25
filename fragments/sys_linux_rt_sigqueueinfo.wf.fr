@@ -1,0 +1,2 @@
+\ forth word sys-linux-rt_sigqueueinfo
+: sys-linux-rt_sigqueueinfo 129 linux3 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-rt_sigsuspend
+: sys-linux-rt_sigsuspend 130 linux2 ;

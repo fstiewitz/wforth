@@ -1,0 +1,2 @@
+\ forth word sys-linux-listxattr
+: sys-linux-listxattr 194 linux3 ;

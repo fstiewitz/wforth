@@ -1,0 +1,2 @@
+\ forth word sys-linux-shutdown
+: sys-linux-shutdown 48 linux2 ;

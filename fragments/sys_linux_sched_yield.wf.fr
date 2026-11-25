@@ -1,0 +1,2 @@
+\ forth word sys-linux-sched_yield
+: sys-linux-sched_yield 24 linux0 ;

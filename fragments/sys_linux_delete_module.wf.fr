@@ -1,0 +1,2 @@
+\ forth word sys-linux-delete_module
+: sys-linux-delete_module 176 linux2 ;

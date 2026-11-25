@@ -1,0 +1,2 @@
+\ forth word sys-linux-timer_settime
+: sys-linux-timer_settime 223 linux4 ;

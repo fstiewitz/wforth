@@ -1,0 +1,2 @@
+\ forth word sys-linux-linkat
+: sys-linux-linkat 265 linux5 ;

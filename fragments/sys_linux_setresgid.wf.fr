@@ -1,0 +1,2 @@
+\ forth word sys-linux-setresgid
+: sys-linux-setresgid 119 linux3 ;

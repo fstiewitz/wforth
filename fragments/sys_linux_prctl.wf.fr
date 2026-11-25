@@ -1,0 +1,2 @@
+\ forth word sys-linux-prctl
+: sys-linux-prctl 157 linux5 ;

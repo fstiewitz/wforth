@@ -1,0 +1,2 @@
+\ forth word sys-linux-vhangup
+: sys-linux-vhangup 153 linux0 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-statx
+: sys-linux-statx 332 linux5 ;

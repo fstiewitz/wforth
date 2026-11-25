@@ -1,0 +1,2 @@
+\ forth word sys-linux-setregid
+: sys-linux-setregid 114 linux2 ;

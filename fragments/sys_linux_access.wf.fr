@@ -1,0 +1,2 @@
+\ forth word sys-linux-access
+: sys-linux-access 21 linux2 ;

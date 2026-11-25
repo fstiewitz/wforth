@@ -1,0 +1,2 @@
+\ forth word sys-linux-recvfrom
+: sys-linux-recvfrom 45 linux6 ;

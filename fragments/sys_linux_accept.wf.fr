@@ -1,0 +1,2 @@
+\ forth word sys-linux-accept
+: sys-linux-accept 43 linux3 ;

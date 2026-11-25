@@ -1,0 +1,2 @@
+\ forth word sys-linux-read
+: sys-linux-read 0 linux3 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-pause
+: sys-linux-pause 34 linux0 ;

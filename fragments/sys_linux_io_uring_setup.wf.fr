@@ -1,0 +1,2 @@
+\ forth word sys-linux-io_uring_setup
+: sys-linux-io_uring_setup 425 linux2 ;

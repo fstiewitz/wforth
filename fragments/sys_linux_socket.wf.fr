@@ -1,0 +1,2 @@
+\ forth word sys-linux-socket
+: sys-linux-socket 41 linux3 ;

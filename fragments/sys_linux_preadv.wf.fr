@@ -1,0 +1,2 @@
+\ forth word sys-linux-preadv
+: sys-linux-preadv 295 linux5 ;

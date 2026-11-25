@@ -1,0 +1,2 @@
+\ forth word sys-linux-getrusage
+: sys-linux-getrusage 98 linux2 ;

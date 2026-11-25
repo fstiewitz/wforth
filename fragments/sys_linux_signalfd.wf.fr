@@ -1,0 +1,2 @@
+\ forth word sys-linux-signalfd
+: sys-linux-signalfd 282 linux3 ;

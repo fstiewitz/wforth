@@ -1,0 +1,2 @@
+\ forth word sys-linux-io_getevents
+: sys-linux-io_getevents 208 linux5 ;

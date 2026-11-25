@@ -1,0 +1,2 @@
+\ forth word sys-linux-sched_getaffinity
+: sys-linux-sched_getaffinity 204 linux3 ;

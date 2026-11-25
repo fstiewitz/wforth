@@ -1,0 +1,2 @@
+\ forth word sys-linux-newstat
+: sys-linux-newstat 4 linux2 ;

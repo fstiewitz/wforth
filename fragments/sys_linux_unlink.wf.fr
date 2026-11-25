@@ -1,0 +1,2 @@
+\ forth word sys-linux-unlink
+: sys-linux-unlink 87 linux1 ;

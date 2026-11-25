@@ -1,0 +1,2 @@
+\ forth word sys-linux-io_destroy
+: sys-linux-io_destroy 207 linux1 ;

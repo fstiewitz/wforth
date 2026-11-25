@@ -1,0 +1,2 @@
+\ forth word sys-linux-futex
+: sys-linux-futex 202 linux6 ;

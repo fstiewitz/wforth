@@ -1,0 +1,2 @@
+\ forth word sys-linux-rt_sigtimedwait
+: sys-linux-rt_sigtimedwait 128 linux4 ;

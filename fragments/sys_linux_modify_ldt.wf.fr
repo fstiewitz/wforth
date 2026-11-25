@@ -1,0 +1,2 @@
+\ forth word sys-linux-modify_ldt
+: sys-linux-modify_ldt 154 linux3 ;

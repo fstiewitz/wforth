@@ -1,0 +1,2 @@
+\ forth word sys-linux-landlock_create_ruleset
+: sys-linux-landlock_create_ruleset 444 linux3 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-pidfd_send_signal
+: sys-linux-pidfd_send_signal 424 linux4 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-move_pages
+: sys-linux-move_pages 279 linux6 ;

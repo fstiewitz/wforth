@@ -1,0 +1,2 @@
+\ forth word sys-linux-fsync
+: sys-linux-fsync 74 linux1 ;

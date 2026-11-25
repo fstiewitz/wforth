@@ -1,0 +1,2 @@
+\ forth word sys-linux-timerfd_create
+: sys-linux-timerfd_create 283 linux2 ;

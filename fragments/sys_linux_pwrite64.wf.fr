@@ -1,0 +1,2 @@
+\ forth word sys-linux-pwrite64
+: sys-linux-pwrite64 18 linux4 ;

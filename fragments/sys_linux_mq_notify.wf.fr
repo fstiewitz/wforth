@@ -1,0 +1,2 @@
+\ forth word sys-linux-mq_notify
+: sys-linux-mq_notify 244 linux2 ;

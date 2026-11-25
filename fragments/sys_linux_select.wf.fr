@@ -1,0 +1,2 @@
+\ forth word sys-linux-select
+: sys-linux-select 23 linux5 ;

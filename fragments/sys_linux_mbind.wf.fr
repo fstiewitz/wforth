@@ -1,0 +1,2 @@
+\ forth word sys-linux-mbind
+: sys-linux-mbind 237 linux6 ;

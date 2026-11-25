@@ -1,0 +1,2 @@
+\ forth word sys-linux-brk
+: sys-linux-brk 12 linux1 ;

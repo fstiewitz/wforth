@@ -1,0 +1,2 @@
+\ forth word sys-linux-pivot_root
+: sys-linux-pivot_root 155 linux2 ;

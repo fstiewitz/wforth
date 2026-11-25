@@ -1,0 +1,2 @@
+\ forth word sys-linux-accept4
+: sys-linux-accept4 288 linux4 ;

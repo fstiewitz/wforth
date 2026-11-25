@@ -1,0 +1,2 @@
+\ forth word sys-linux-shmctl
+: sys-linux-shmctl 31 linux3 ;

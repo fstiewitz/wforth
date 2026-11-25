@@ -1,0 +1,2 @@
+\ forth word sys-linux-mount
+: sys-linux-mount 165 linux5 ;

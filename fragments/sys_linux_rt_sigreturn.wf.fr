@@ -1,0 +1,2 @@
+\ forth word sys-linux-rt_sigreturn
+: sys-linux-rt_sigreturn 15 linux0 ;

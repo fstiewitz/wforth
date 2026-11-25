@@ -1,0 +1,2 @@
+\ forth word sys-linux-process_vm_readv
+: sys-linux-process_vm_readv 310 linux6 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-set_tid_address
+: sys-linux-set_tid_address 218 linux1 ;

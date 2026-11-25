@@ -1,0 +1,2 @@
+\ forth word sys-linux-futex_waitv
+: sys-linux-futex_waitv 449 linux5 ;

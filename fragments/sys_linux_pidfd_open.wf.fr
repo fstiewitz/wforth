@@ -1,0 +1,2 @@
+\ forth word sys-linux-pidfd_open
+: sys-linux-pidfd_open 434 linux2 ;

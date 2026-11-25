@@ -1,0 +1,2 @@
+\ forth word sys-linux-timerfd_settime
+: sys-linux-timerfd_settime 286 linux4 ;

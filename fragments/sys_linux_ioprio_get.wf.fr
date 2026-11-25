@@ -1,0 +1,2 @@
+\ forth word sys-linux-ioprio_get
+: sys-linux-ioprio_get 252 linux2 ;

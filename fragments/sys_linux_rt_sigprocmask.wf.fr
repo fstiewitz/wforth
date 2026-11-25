@@ -1,0 +1,2 @@
+\ forth word sys-linux-rt_sigprocmask
+: sys-linux-rt_sigprocmask 14 linux4 ;

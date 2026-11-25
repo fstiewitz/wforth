@@ -1,0 +1,2 @@
+\ forth word sys-linux-open_tree_attr
+: sys-linux-open_tree_attr 467 linux5 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-mseal
+: sys-linux-mseal 462 linux3 ;

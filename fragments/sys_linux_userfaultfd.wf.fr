@@ -1,0 +1,2 @@
+\ forth word sys-linux-userfaultfd
+: sys-linux-userfaultfd 323 linux1 ;

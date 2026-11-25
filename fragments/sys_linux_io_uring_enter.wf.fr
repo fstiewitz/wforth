@@ -1,0 +1,2 @@
+\ forth word sys-linux-io_uring_enter
+: sys-linux-io_uring_enter 426 linux6 ;

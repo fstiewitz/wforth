@@ -1,0 +1,2 @@
+\ forth word sys-linux-fadvise64
+: sys-linux-fadvise64 221 linux4 ;

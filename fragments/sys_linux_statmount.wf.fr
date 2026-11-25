@@ -1,0 +1,2 @@
+\ forth word sys-linux-statmount
+: sys-linux-statmount 457 linux4 ;

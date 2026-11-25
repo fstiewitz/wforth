@@ -1,0 +1,2 @@
+\ forth word sys-linux-process_madvise
+: sys-linux-process_madvise 440 linux5 ;

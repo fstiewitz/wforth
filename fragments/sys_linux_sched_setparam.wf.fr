@@ -1,0 +1,2 @@
+\ forth word sys-linux-sched_setparam
+: sys-linux-sched_setparam 142 linux2 ;

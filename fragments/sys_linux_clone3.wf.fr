@@ -1,0 +1,2 @@
+\ forth word sys-linux-clone3
+: sys-linux-clone3 435 linux2 ;

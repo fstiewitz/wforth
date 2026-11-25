@@ -1,0 +1,2 @@
+\ forth word sys-linux-clock_nanosleep
+: sys-linux-clock_nanosleep 230 linux4 ;

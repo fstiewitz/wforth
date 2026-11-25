@@ -1,0 +1,2 @@
+\ forth word sys-linux-kexec_load
+: sys-linux-kexec_load 246 linux4 ;

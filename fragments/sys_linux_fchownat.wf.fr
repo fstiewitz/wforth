@@ -1,0 +1,2 @@
+\ forth word sys-linux-fchownat
+: sys-linux-fchownat 260 linux5 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-flock
+: sys-linux-flock 73 linux2 ;

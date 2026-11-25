@@ -1,0 +1,2 @@
+\ forth word sys-linux-sendto
+: sys-linux-sendto 44 linux6 ;

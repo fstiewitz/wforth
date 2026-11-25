@@ -1,0 +1,2 @@
+\ forth word sys-linux-newlstat
+: sys-linux-newlstat 6 linux2 ;

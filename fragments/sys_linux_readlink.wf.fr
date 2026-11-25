@@ -1,0 +1,2 @@
+\ forth word sys-linux-readlink
+: sys-linux-readlink 89 linux3 ;

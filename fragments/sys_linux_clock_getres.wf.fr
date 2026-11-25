@@ -1,0 +1,2 @@
+\ forth word sys-linux-clock_getres
+: sys-linux-clock_getres 229 linux2 ;

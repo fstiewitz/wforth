@@ -1,0 +1,2 @@
+\ forth word sys-linux-set_robust_list
+: sys-linux-set_robust_list 273 linux2 ;

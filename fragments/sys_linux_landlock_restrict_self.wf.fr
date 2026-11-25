@@ -1,0 +1,2 @@
+\ forth word sys-linux-landlock_restrict_self
+: sys-linux-landlock_restrict_self 446 linux2 ;

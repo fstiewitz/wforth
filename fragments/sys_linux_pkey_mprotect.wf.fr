@@ -1,0 +1,2 @@
+\ forth word sys-linux-pkey_mprotect
+: sys-linux-pkey_mprotect 329 linux4 ;

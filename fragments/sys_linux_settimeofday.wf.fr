@@ -1,0 +1,2 @@
+\ forth word sys-linux-settimeofday
+: sys-linux-settimeofday 164 linux2 ;

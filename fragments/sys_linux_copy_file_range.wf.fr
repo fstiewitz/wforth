@@ -1,0 +1,2 @@
+\ forth word sys-linux-copy_file_range
+: sys-linux-copy_file_range 326 linux6 ;

@@ -1,0 +1,2 @@
+\ forth word sys-linux-get_mempolicy
+: sys-linux-get_mempolicy 239 linux5 ;

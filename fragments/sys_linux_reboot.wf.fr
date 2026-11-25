@@ -1,0 +1,2 @@
+\ forth word sys-linux-reboot
+: sys-linux-reboot 169 linux4 ;

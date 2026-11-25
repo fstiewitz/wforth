@@ -1,0 +1,2 @@
+\ forth word sys-linux-dup2
+: sys-linux-dup2 33 linux2 ;

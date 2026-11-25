@@ -1,0 +1,2 @@
+\ forth word sys-linux-futimesat
+: sys-linux-futimesat 261 linux3 ;

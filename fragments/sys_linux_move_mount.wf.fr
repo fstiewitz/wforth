@@ -1,0 +1,2 @@
+\ forth word sys-linux-move_mount
+: sys-linux-move_mount 429 linux5 ;

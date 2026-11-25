@@ -1,0 +1,2 @@
+\ forth word sys-linux-remap_file_pages
+: sys-linux-remap_file_pages 216 linux5 ;

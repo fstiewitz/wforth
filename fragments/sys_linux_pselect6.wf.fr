@@ -1,0 +1,2 @@
+\ forth word sys-linux-pselect6
+: sys-linux-pselect6 270 linux6 ;

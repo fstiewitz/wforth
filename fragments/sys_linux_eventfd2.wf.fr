@@ -1,0 +1,2 @@
+\ forth word sys-linux-eventfd2
+: sys-linux-eventfd2 290 linux2 ;

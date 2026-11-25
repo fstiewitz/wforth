@@ -1,0 +1,2 @@
+\ forth word sys-linux-getgid
+: sys-linux-getgid 104 linux0 ;
