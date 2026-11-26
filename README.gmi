@@ -17,19 +17,13 @@ the 'maxtext' profile implements most of its words as native words in assembly. 
 
 building some profiles might require a cross-compiler (the Makefile assumes x86_64 as host). testing some profiles might require 'qemu-user' to be available for the target architecture.
 
-to use:
+## features
 
-    ./wforth
-    ./wforth-maxtext
-    ./wforth-rv64
-    ./wforth-aarch64
+all profiles implement a subset of word lists defined in 'lists/'.
 
-to test:
+all profiles implement 'core', which contains the words listed in the section below.
 
-    make test-wforth
-    make test-wforth-maxtext
-    make test-wforth-rv64
-    make test-wforth-aarch64
+'wforth' and 'wforth-maxtext' implement 'linux', which contains words in the format 'sys-linux-CALL' where 'CALL' is the name of a syscall (like 'sys-linux-open', 'sys-linux-mmap', 'sys-linux-epoll_wait', etc.).
 
 ## porting
 
