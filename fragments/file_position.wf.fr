@@ -1,0 +1,4 @@
+\ forth word file-position
+: file-position
+    0 1 sys-linux-lseek dup 0 < if dup dup exit then
+    s>d 0 ;

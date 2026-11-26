@@ -1,0 +1,3 @@
+\ forth word reposition-file
+: reposition-file ( ud fileid -- ior )
+    nip swap 0 sys-linux-lseek dup 0 > if drop 0 then ;

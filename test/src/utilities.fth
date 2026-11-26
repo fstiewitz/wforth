@@ -95,8 +95,8 @@ CREATE SBUF2 SBUF-SIZE CHARS ALLOT
 \ ($") saves a counted string at (caddr)
 : ($")  ( caddr "ccc" -- caddr' u )
    [CHAR] " PARSE ROT 2DUP C!       ( -- ca2 u2 ca)
-   CHAR+ SWAP 2DUP 2>R CHARS MOVE   ( -- )  ( R: -- ca' u2 )
-   2R>
+   CHAR+ SWAP 2DUP >R >R CHARS MOVE   ( -- )  ( R: -- ca' u2 )
+   R> R>
 ;
 
 : $"   ( "ccc" -- caddr u )  SBUF1 ($") ;

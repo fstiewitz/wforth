@@ -1,0 +1,5 @@
+\ forth word read-file
+: read-file ( c-addr u fileid -- u ior )
+    rot rot sys-linux-read
+    dup 0 < if 0 swap exit then
+    0 ;

@@ -1,0 +1,2 @@
+\ forth word w/o
+: w/o 1 ;

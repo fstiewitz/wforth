@@ -1,0 +1,7 @@
+\ forth word >cstr
+: >cstr
+    here unused ?dup if
+        + over - 1 -
+        2dup >r >r swap move
+        r> r> swap over + 0 swap c! 0
+    else drop 2drop 1 then ;

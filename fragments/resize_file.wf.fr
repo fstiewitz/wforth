@@ -1,0 +1,3 @@
+\ forth word resize-file
+: resize-file ( ud fileid -- ior )
+    nip swap sys-linux-ftruncate ;

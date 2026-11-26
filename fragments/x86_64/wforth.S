@@ -82,6 +82,7 @@ wforth_c_s3:
 .quad 0
 memory:
 .fill 32000, 1
+memoryend:
 .section .text
 main:
 .globl main
@@ -98,5 +99,6 @@ main:
     .quad WFORTH_INFO0
     .quad WFORTH_INFO1
     .quad WFORTH_INFO2
+    .quad memoryend
 .section .data.mem
 .globl current

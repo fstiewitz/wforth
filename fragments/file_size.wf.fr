@@ -1,0 +1,6 @@
+\ forth word file-size
+: file-size
+    here unused + 144 - dup >r
+    sys-linux-newfstat ?dup if r> drop exit then
+    r> 48 + @ s>d 0 ;
+    

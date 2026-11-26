@@ -1,0 +1,2 @@
+\ forth word pad
+: pad here 128 + ;

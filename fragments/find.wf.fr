@@ -1,3 +1,6 @@
 \ forth word find
 : find
-count ?dup if current search-wordlist else drop 0 then ;
+    dup >r
+    count ?dup if
+        current search-wordlist dup 0= if r> swap else r> drop then
+    else drop r> 0 then ;

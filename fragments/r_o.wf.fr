@@ -1,0 +1,2 @@
+\ forth word r/o
+: r/o 0 ;

@@ -1,0 +1,2 @@
+\ forth word unused
+: unused (refs) 3 cells + @ here - 0 max ;

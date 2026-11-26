@@ -1,0 +1,19 @@
+\ forth word read-line
+: read-line ( c-addr u fileid -- u flag ior )
+    0 >r >r
+    begin
+        ?dup
+    while
+        over r@ swap 1 sys-linux-read
+        dup 0 < if r> r> 2drop exit then
+        if
+            over c@ 10 = if 2drop r> drop r> -1 0 exit then
+            1 /string r> r> 1+ >r >r
+        else
+            2drop
+            r> drop
+            r> dup 0= invert
+            0
+            exit
+        then
+    repeat drop r> drop r> -1 0 ;

@@ -1,0 +1,5 @@
+\ forth word create-file
+: create-file
+    >r >cstr ?dup if r> drop exit then
+    r> 64 512 or or -1 sys-linux-open
+    dup 0< if 0 swap else 0 then ;

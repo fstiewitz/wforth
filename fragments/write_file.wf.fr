@@ -1,0 +1,10 @@
+\ forth word write-file
+: write-file ( c-addr u fileid -- ior )
+    >r
+    begin
+        ?dup
+    while
+        2dup r@ rot rot sys-linux-write
+        dup 0 < if nip nip r> drop exit then
+        /string
+    repeat drop r> drop 0 ;

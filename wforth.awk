@@ -44,6 +44,8 @@ function compile() {
             i = i + 1
         } else if($(i)=="\\") {
             return;
+        } else if($(i)=="(") {
+            while(i<=NF && $(i)!=")")++i;
         } else if($(i)=="immediate") {
             lines[fns[current]] = cmd["put-cell"] " 1"
             imm[current] = 1

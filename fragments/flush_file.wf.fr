@@ -1,0 +1,2 @@
+\ forth word flush-file
+: flush-file drop 0 ;

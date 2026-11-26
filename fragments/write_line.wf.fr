@@ -1,0 +1,5 @@
+\ forth word write-line
+: write-line ( c-addr u fileid -- ior )
+    dup >r
+    write-file ?dup if r> drop exit then
+    10 sp@ 1 r> write-file nip ;

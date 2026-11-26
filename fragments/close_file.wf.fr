@@ -1,0 +1,2 @@
+\ forth word close-file
+: close-file sys-linux-close ;

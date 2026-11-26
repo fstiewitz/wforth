@@ -5,11 +5,11 @@ all: wforth wforth-maxtext wforth-rv64 wforth-aarch64 test
 
 .PHONY: wforth
 wforth:
-	CC=$(CC) CFLAGS=$(CFLAGS) ./build.sh $@ x86_64 core linux memory
+	CC=$(CC) CFLAGS=$(CFLAGS) ./build.sh $@ x86_64 core linux memory file
 
 .PHONY: wforth-maxtext
 wforth-maxtext:
-	CC=$(CC) CFLAGS=$(CFLAGS) ./build.sh $@ x86_64/maxtext core linux memory
+	CC=$(CC) CFLAGS=$(CFLAGS) ./build.sh $@ x86_64/maxtext core linux memory file
 
 .PHONY: wforth-rv64
 wforth-rv64:
