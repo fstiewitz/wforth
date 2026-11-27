@@ -1,0 +1,38 @@
+\ forth word (s\")
+: (s\")
+    (next-s")
+    dup >r >r 0 >r
+    0 begin
+        source >in @ /string
+        ?dup 0= if drop r> r> drop r> swap exit then
+        drop 1 >in +!
+        c@ over if
+            dup 97 = if drop 7 then
+            dup 98 = if drop 8 then
+            dup 101 = if drop 27 then
+            dup 102 = if drop 12 then
+            dup 108 = if drop 10 then
+            dup 109 = if drop r> r> 13 over c! 1+ >r 1+ >r 10 then
+            dup 110 = if drop 10 then
+            dup 113 = if drop 34 then
+            dup 114 = if drop 13 then
+            dup 116 = if drop 9 then
+            dup 118 = if drop 11 then
+            dup 122 = if drop 0 then
+            dup 120 = if
+                drop
+                0 0 base @ >r hex
+                source >in @ /string drop 2
+                2 >in +!
+                >number 2drop d>s r> base !
+            then
+            r> r> rot over c! 1+ >r 1+ >r
+            drop 0
+        else
+            dup 34 = if 2drop r> r> drop r> swap exit then
+            dup 92 = if 2drop 1
+            else
+                r> r> rot over c! 1+ >r 1+ >r
+            then
+        then
+    again ;

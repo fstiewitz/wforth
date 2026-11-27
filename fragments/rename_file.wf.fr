@@ -1,0 +1,5 @@
+\ forth word rename-file
+: rename-file ( c-addr u c-addr u -- ior )
+    0 >cstr ?dup if nip nip nip nip exit then swap >r
+    >cstr ?dup if nip nip r> drop exit then drop
+    r> sys-linux-rename ;

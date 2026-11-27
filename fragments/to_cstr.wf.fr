@@ -1,7 +1,8 @@
 \ forth word >cstr
-: >cstr
+: >cstr ( c-addr u u -- c-addr u flag )
+    2dup + 1+ >r
     here unused ?dup if
-        + over - 1 -
+        + swap - over - 1 -
         2dup >r >r swap move
-        r> r> swap over + 0 swap c! 0
-    else drop 2drop 1 then ;
+        r> r> swap over + 0 swap c! 0 r> swap
+    else 2drop 2drop 0 1 r> drop then ;

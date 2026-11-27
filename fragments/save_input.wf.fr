@@ -1,0 +1,10 @@
+\ forth word save-input
+: save-input
+    source-id @ -1 = if
+        source >in @ 3 exit
+    then
+    source-id @ ?dup if
+        dup file-position throw
+        d>s source nip - 1- s>d \ TODO 1- iff eol is exactly 1 byte
+        >in @ 4
+    else >in @ 1 then ;

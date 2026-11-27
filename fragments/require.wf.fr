@@ -1,0 +1,3 @@
+\ forth word require
+: require
+    parse-name dup 0= if -32 throw then required ;

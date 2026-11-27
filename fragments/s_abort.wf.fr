@@ -1,0 +1,10 @@
+\ forth word abort"
+: abort"
+    postpone if
+    postpone s"
+    postpone (abort-msg)
+    postpone 2!
+    -2 postpone literal
+    postpone throw
+    postpone then
+; immediate

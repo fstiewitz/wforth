@@ -1,13 +1,12 @@
 \ forth immediate word s"
 : s"
     34 (parse-name)
-    state @ if
-        postpone (str)
-        dup ,
-        begin
-            ?dup
-        while
-            over c@ c,
-            1 /string
-        repeat drop align
-    then ; immediate
+    postpone (str)
+    dup ,
+    begin
+        ?dup
+    while
+        over c@ c,
+        1 /string
+    repeat drop align
+; immediate

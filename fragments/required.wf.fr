@@ -1,0 +1,15 @@
+\ forth word required
+: required ( c-addr u -- )
+    (required) @
+    begin
+        ?dup
+    while
+        >r 2dup
+        r@
+        dup cell+ @
+        swap 2 cells + swap compare 0= if
+            r> drop 2drop exit
+        then
+        r> @
+    repeat
+    included ;

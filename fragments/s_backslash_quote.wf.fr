@@ -1,0 +1,13 @@
+\ forth immediate word s\"
+: s\"
+    (s\")
+    state @ if
+        postpone (str)
+        dup ,
+        begin
+            ?dup
+        while
+            over c@ c,
+            1 /string
+        repeat drop align
+    then ; immediate

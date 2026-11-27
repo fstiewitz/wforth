@@ -123,6 +123,6 @@ ADDR1 @ 50 CHECK-CELL-MEM
 
 \ ------------------------------------------------------------------------------
 
-\ MEMORY-ERRORS SET-ERROR-COUNT
+MEMORY-ERRORS SET-ERROR-COUNT
 
 CR .( End of Memory-Allocation word tests) CR

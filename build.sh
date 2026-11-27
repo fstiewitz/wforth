@@ -37,6 +37,10 @@ function forth_immediates() {
     done
 }
 
+function list_filter() {
+    awk -f listfilter.awk -vLISTS="$lists" < "lists/$1.txt"
+}
+
 out_name=$1
 profile=fragments/$2
 sfile=$(mktemp --suffix=.S)
@@ -56,6 +60,7 @@ exec > $sfile
 echo "$profile" | awk -vRS=/ '{if(p=="")p=$1;else p = p "/" $1; print "// search path " p}'
 shift
 shift
+lists="$@"
 preamble=$(find_in "wforth.S" "wforth.S")
 echo "// using preamble $preamble"
 cat $preamble
@@ -63,10 +68,11 @@ echo ".section .text"
 for arg in "$@"
 do
     echo "// WORDLIST " "$arg"
-    files=$(for c in $(awk '{print $2}' < "lists/$arg.txt")
+    files=$(for c in $(list_filter "$arg")
     do
         find_in "$c.wf.*" "$c" || exit 1
     done)
+    if [ $? -ne 0 ]; then exit 1; fi
     for file in $(code_list $files)
     do
        cat $file | grep -v '^//'
@@ -84,10 +90,11 @@ echo "MEM START"
 for arg in "$@"
 do
     echo "// WORDLIST " "$arg"
-    files=$(for c in $(awk '{print $2}' < "lists/$arg.txt")
+    files=$(for c in $(list_filter "$arg")
     do
         find_in "$c.wf.*" "$c" || exit 1
     done)
+    if [ $? -ne 0 ]; then exit 1; fi
     for file in $files
     do
         if [[ ${file##*.wf} = ".S" ]] then
@@ -104,10 +111,11 @@ echo "CODE START"
 for arg in "$@"
 do
     echo "\ WORDLIST " "$arg"
-    files=$(for c in $(awk '{print $2}' < "lists/$arg.txt")
+    files=$(for c in $(list_filter "$arg")
     do
         find_in "$c.wf.*" "$c" || exit 1
     done)
+    if [ $? -ne 0 ]; then exit 1; fi
     for file in $files
     do
         if [[ ${file##*.wf} = ".fr" ]] then

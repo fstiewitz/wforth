@@ -274,7 +274,13 @@ TESTING nested SAVE-INPUT, RESTORE-INPUT and REFILL from a file
    ABORT" REFILL FAILED"
 ;
 
+variable SI_INC \ no coreexttest
 0 SI_INC !
+: si1 \ no coreexttest
+    SI_INC @ >IN +!
+    15 SI_INC !
+;
+: S$ s" save-input si1 restore-input 12345" ; \ no coreexttest
 
 CREATE 2RES -1 , -1 ,   \ Don't use 2VARIABLE from Double number word set 
 

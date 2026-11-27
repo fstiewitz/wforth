@@ -1,0 +1,12 @@
+\ forth word included
+: included
+    align here (required) @ , (required) !
+    dup ,
+    2dup >r >r
+    begin
+        ?dup
+    while
+        over c@ c,
+        1 /string
+    repeat drop r> r>
+    r/o open-file throw include-file ;

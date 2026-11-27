@@ -1,0 +1,2 @@
+\ forth word (s")
+161 chars buffer: (s")

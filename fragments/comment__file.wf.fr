@@ -1,0 +1,14 @@
+\ forth immediate word (
+: (
+    begin
+        begin            
+            source >in @ /string
+        while
+            1 >in +!
+            c@ 41 = if exit then
+        repeat drop
+        source-id @ if
+            refill 0=
+        else -1 then
+    until
+; immediate

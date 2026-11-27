@@ -31,7 +31,7 @@ test-wforth-maxtext:
 
 .PHONY: test-wforth
 test-wforth:
-	cd test/src && cat tester.fr core.fr memorytest.fth | ../../wforth | diff - ../../test.x86_64.exp
+	cd test/src && printf 's" runtests.fth" included\nhello' | ../../wforth
 
 .PHONY: test-wforth-rv64
 test-wforth-rv64:

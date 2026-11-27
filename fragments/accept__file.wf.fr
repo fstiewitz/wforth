@@ -1,0 +1,3 @@
+\ forth word accept
+: accept
+    0 read-line 0= and 0= if drop 0 then ;

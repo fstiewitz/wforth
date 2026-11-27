@@ -1,0 +1,3 @@
+\ forth word include
+: include
+    parse-name dup 0= if -32 throw then included ;

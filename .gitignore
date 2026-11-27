@@ -6,3 +6,4 @@ wforth-*
 *_m.S
 ./wforth.S
 wforth-*.S
+fatest*

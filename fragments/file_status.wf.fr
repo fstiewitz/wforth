@@ -1,0 +1,8 @@
+\ forth word file-status
+: file-status ( c-addr u -- x ior )
+    0 >cstr ?dup if nip exit then 144 + here unused + swap -
+    dup >r sys-linux-newstat
+    r> swap ?dup if exit then
+    8 + @ 0 ;
+
+

@@ -1,0 +1,7 @@
+\ forth word (next-s")
+: (next-s")
+    (s")
+    dup c@
+    2dup 80 + 160 mod
+    swap c!
+    + 1+ ;

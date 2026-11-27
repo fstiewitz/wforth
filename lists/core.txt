@@ -2,6 +2,7 @@
 #       number
 #>      number_bracket
 '       tick
+(       comment__file   file
 (       comment
 *       star
 */      star_slash
@@ -39,7 +40,9 @@
 2over   two_over
 2swap   two_swap
 (abort-msg) sys_abort_msg
+abort"  s_abort
 abs abs
+accept  accept__file    file
 accept accept
 again again
 ahead ahead
@@ -89,6 +92,7 @@ d>s         d_to_s
 dup dup
 else else
 emit emit
+evaluate    evaluate__file  file
 evaluate evaluate
 execute execute
 exit exit
@@ -145,6 +149,7 @@ quit quit
 r>      r_from
 r@      r_fetch
 recurse recurse
+refill  refill__file  file
 refill refill
 (refs)  sys_refs
 repeat repeat
@@ -153,6 +158,7 @@ rp!     rp_store
 rp@     rp_fetch
 rshift rshift
 #s      number_s
+s"      s_string__file  file
 s"      s_string
 s>d     s_to_d
 search-wordlist search_wordlist

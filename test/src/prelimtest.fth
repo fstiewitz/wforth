@@ -40,7 +40,8 @@ SOURCE ( These lines test SOURCE, TYPE, CR and parenthetic comments ) TYPE CR
 
 ( Pass #8: testing VARIABLE ) VARIABLE Y 2 Y ! Y @ >IN +! xx.SRC
 
-: MSG 41 WORD COUNT ;  ( 41 is the ASCII code for right parenthesis )
+: MSG 41 WORD COUNT ; ( 41 is the ASCII code for right parenthesis )
+
 ( The next tests MSG leaves 2 items on the data stack )
 ( Pass #9: testing WORD COUNT ) 5 MSG abcdef) Y ! Y ! >IN +! xxxxx.SRC
 ( Pass #10: testing WORD COUNT ) MSG ab) >IN +! xxY ! .SRC

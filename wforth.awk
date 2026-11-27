@@ -74,6 +74,9 @@ function compile() {
             i = i + 4
         } else if($(i)=="begin") {
             cst[CS++, "pos"] = LC
+        } else if($(i)=="again") {
+            add_line(cmd["put-cell"] " sys_jmp");
+            add_line(cmd["put-cell"] " " (cmd["cell-size"]*(cst[--CS, "pos"] - LC)));
         } else if($(i)=="repeat") {
             add_line(cmd["put-cell"] " sys_jmp");
             add_line(cmd["put-cell"] " " (cmd["cell-size"]*(cst[--CS, "pos"] - LC)));
@@ -154,9 +157,9 @@ function compile() {
     add_line("")
     fnh("(source-str)", 2)
     add_line(cmd["put-cell"] " .variable")
-    add_line(cmd["put-cell"] " 0")
-    add_line(cmd["put-cell"] " 0")
-    add_line(cmd["put-cell"] " 0")
+    add_line(cmd["put-cell"] " 0") # size
+    add_line(cmd["put-cell"] " 0") # >in
+    add_line(cmd["put-cell"] " 0") # ptr
     add_line(".fill 256, 1")
     next
 }
