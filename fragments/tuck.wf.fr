@@ -1,0 +1,2 @@
+\ forth word tuck
+: tuck swap over ;

@@ -3,6 +3,7 @@
 align
 parse-name ?dup if
     here (current) !
+    (current) cell+ 0 swap !
     current @ ,
     begin
         ?dup

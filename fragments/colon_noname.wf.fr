@@ -1,0 +1,12 @@
+\ forth word :noname
+: :noname
+    align
+    here (current) !
+    (current) cell+ 0 swap !
+    current @ ,
+    0 c,
+    align
+    0 ,
+    ['] create @ ,
+    -1 (current) cell+ !
+    -1 state ! ;

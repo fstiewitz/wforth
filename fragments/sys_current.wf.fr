@@ -1,2 +1,2 @@
 \ forth word (current)
-variable (current)
+2variable (current)

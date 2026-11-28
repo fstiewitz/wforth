@@ -17,6 +17,7 @@
 /       slash
 (:)     sys_docol
 :       colon
+:noname colon_noname
 ;       semi_colon
 <       less_than
 <#      bracket_number
