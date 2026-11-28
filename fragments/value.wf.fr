@@ -1,0 +1,9 @@
+\ forth word value
+: value create , immediate does>
+    dup 4 cells - @ 1 and 0=
+    state @ and if
+        postpone literal
+        postpone @
+    else
+        @
+    then ;

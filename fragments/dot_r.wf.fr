@@ -1,0 +1,4 @@
+\ forth word .r
+: .r
+    swap dup abs 0 <# #s rot sign #>
+    rot over - spaces type ;

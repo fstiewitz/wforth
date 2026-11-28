@@ -1,0 +1,2 @@
+\ forth word 2>r
+: 2>r r> rot rot swap >r >r >r ;

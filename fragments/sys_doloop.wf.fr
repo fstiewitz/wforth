@@ -8,7 +8,6 @@ while
     postpone then
 repeat
 3 = if
-    drop
     postpone else
     postpone 2drop
     postpone then

@@ -1,0 +1,13 @@
+\ forth word roll
+: roll
+    dup 0= if drop exit then
+    0
+    begin
+        rot >r
+        1+ 2dup =
+    until
+    drop
+    begin
+        r> rot rot 1-
+        dup 0=
+    until drop ;

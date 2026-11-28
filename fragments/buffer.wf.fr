@@ -1,0 +1,2 @@
+\ forth word buffer:
+: buffer: create allot ;

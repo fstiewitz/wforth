@@ -1,1 +1,16 @@
+.r      dot_r
+<>      not_equal
+?do     q_do
+0<>     zero_not_equal
+0>      zero_greater_than
+2>r     two_to_r
+2r@     two_r_fetch
+2r>     two_r_from
+buffer: buffer
+marker  marker
+pick    pick
+roll    roll
+to      to
 tuck    tuck
+value   value
+u>      u_greater_than

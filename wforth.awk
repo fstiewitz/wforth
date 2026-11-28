@@ -120,6 +120,12 @@ function compile() {
             add_line(cmd["put-cell"] " sys_push")
             add_line(cmd["put-cell"] " " getcanon($(i+1)))
             i = i + 1
+        } else if($(i)=="does>") {
+            add_line(cmd["put-cell"] " sys_push")
+            add_line(cmd["put-cell"] " .does" doesno)
+            add_line(cmd["put-cell"] " sys_does")
+            add_line(cmd["put-cell"] " exit")
+            add_line(".does" doesno++ ":")
         } else if($(i)=="(string-word)") {
             add_line(cmd["put-cell"] " sys_str")
             add_line(cmd["put-cell"] " " length($(i+1)))
@@ -147,6 +153,7 @@ function compile() {
 /MEM START/ {
     current = ""
     st = 0
+    doesno = 0
     canon["current"] = "current"
     canon["(source-str)"] = "sys_source_str"
     canon["state"] = "state"

@@ -1,2 +1,3 @@
 \ forth word within
-: within rot dup rot < >r swap < invert r> and ;
+: within ( x x x -- flag )
+    over - >r - r> u< ;

@@ -1,0 +1,10 @@
+\ forth immediate word ?do
+: ?do
+    postpone 2dup
+    postpone <>
+    postpone if
+    postpone >r
+    postpone >r
+    3
+    postpone begin
+; immediate
