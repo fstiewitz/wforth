@@ -1,0 +1,2 @@
+\ forth immediate word case
+: case 2 ; immediate

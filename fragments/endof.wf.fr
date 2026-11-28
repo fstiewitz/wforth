@@ -1,0 +1,5 @@
+\ forth immediate word endof
+: endof
+    postpone ahead
+    1 cs-roll
+    postpone then ; immediate

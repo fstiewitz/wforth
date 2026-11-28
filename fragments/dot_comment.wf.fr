@@ -1,4 +1,4 @@
-\ forth word .(
+\ forth immediate word .(
 : .(
 source >in @ /string 0 >r
 begin
@@ -8,4 +8,4 @@ while
     emit
     1 /string
     r> 1 + >r
-repeat drop r> 1 + >in +! ;
+repeat drop r> 1 + >in +! ; immediate

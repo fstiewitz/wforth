@@ -1,0 +1,2 @@
+\ forth word erase
+: erase 0 fill ;

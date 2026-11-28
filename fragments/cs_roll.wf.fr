@@ -1,0 +1,2 @@
+\ forth word cs-roll
+: cs-roll roll ;

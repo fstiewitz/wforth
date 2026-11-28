@@ -1,0 +1,4 @@
+\ forth word u.r
+: u.r
+    swap 0 <# #s #>
+    rot over - spaces type ;

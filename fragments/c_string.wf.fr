@@ -1,0 +1,12 @@
+\ forth immediate word c"
+: c"
+    postpone ahead
+    34 (parse-name)
+    here >r
+    dup c,
+    begin ?dup while
+        over c@ c,
+        1 /string
+    repeat drop align
+    postpone then
+    r> postpone literal ; immediate

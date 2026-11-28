@@ -81,7 +81,7 @@ wforth_c_s3:
 .globl wforth_c_s3
 .quad 0
 memory:
-.fill 32000, 1
+.fill 64000, 1
 memoryend:
 .section .text
 main:

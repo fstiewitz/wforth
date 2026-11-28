@@ -1,0 +1,8 @@
+\ forth immediate word endcase
+: endcase
+    postpone drop
+    begin
+        dup 2 <>
+    while
+        postpone then
+    repeat drop ; immediate
