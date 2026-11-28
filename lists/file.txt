@@ -31,6 +31,7 @@ unused              unused
 >cstr               to_cstr
 n>r                 n_to_r
 nr>                 n_r_from
+(source-id)         sys_source_id
 (next-s")           sys_next_s_quote
 s\"                 s_backslash_quote
 (s")                sys_s_string

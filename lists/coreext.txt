@@ -9,9 +9,15 @@
 buffer: buffer
 case    case
 c"      c_string
+defer   defer
+defer@  defer_fetch
+defer!  defer_store
+is      is
+action-of   action_of
 endcase endcase
 endof   endof
 erase   erase
+holds   holds
 marker  marker
 of      of
 pick    pick

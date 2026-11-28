@@ -1,0 +1,2 @@
+\ forth word defer@
+: defer@ >body @ ;

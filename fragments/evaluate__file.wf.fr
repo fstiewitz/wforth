@@ -5,14 +5,14 @@
 dup rot swap !
 dup rot swap 2 cells + !
 1 cells + 0 swap !
-source-id @ >r
--1 source-id !
+source-id >r
+-1 (source-id) !
 ['] interpret catch ?dup if
-    r> source-id !
+    r> (source-id) !
     r> (source-str) dup rot swap 2 cells + !
     r> r> rot 2!
     throw
 then
-r> source-id !
+r> (source-id) !
 r> (source-str) dup rot swap 2 cells + !
 r> r> rot 2! ;

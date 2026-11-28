@@ -1,7 +1,7 @@
 \ forth word include-file
 : include-file
     save-input n>r
-    source-id !
+    (source-id) !
     begin refill while interpret repeat
-    source-id @ close-file drop
+    source-id close-file drop
     nr> restore-input drop ;

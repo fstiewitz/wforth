@@ -1,0 +1,8 @@
+\ forth immediate word is
+: is
+    state @ if
+        postpone [']
+        postpone defer!
+    else
+        ' defer!
+    then ; immediate

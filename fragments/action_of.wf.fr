@@ -1,0 +1,8 @@
+\ forth immediate word action-of
+: action-of
+    state @ if
+        postpone [']
+        postpone defer@
+    else
+        ' defer@
+    then ; immediate

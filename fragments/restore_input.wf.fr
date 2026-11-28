@@ -1,14 +1,14 @@
 \ forth word restore-input
 : restore-input
     dup 4 = if drop
-        >in ! rot source-id !
-        source-id @ reposition-file throw
+        >in ! rot (source-id) !
+        source-id reposition-file throw
         >in @ refill drop >in !
         0
         exit
     then
     dup 3 = if drop
-        -1 source-id !
+        -1 (source-id) !
         >in !
         (source-str) !
         (source-str) 2 cells + !
@@ -16,7 +16,7 @@
         exit
     then
     dup 1 = if 2drop
-        0 source-id !
+        0 (source-id) !
         source >in ! drop
         0
         exit

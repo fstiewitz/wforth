@@ -1,0 +1,3 @@
+\ forth word holds
+: holds
+    begin dup while 1- 2dup + c@ hold repeat 2drop ;

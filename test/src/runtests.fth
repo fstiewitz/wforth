@@ -25,7 +25,7 @@ S" memorytest.fth" INCLUDED
 \ S" toolstest.fth" INCLUDED
 \ S" searchordertest.fth" INCLUDED
 \ S" stringtest.fth" INCLUDED
-\ REPORT-ERRORS
+REPORT-ERRORS
 
 CR .( Forth tests completed ) CR CR
 

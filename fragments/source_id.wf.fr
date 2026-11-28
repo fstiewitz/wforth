@@ -1,2 +1,2 @@
 \ forth word source-id
-variable source-id
+: source-id (source-id) @ ;
