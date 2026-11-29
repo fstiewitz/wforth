@@ -5,6 +5,8 @@
     then
     source-id ?dup if
         dup file-position throw
-        d>s source nip - 1- s>d \ TODO 1- iff eol is exactly 1 byte
+        d>s source nip -
+        (source-str) 3 cells + @ if 1- then
+        s>d \ TODO 1- iff eol is exactly 1 byte
         >in @ 4
     else >in @ 1 then ;

@@ -167,6 +167,7 @@ function compile() {
     add_line(cmd["put-cell"] " 0") # size
     add_line(cmd["put-cell"] " 0") # >in
     add_line(cmd["put-cell"] " 0") # ptr
+    add_line(cmd["put-cell"] " 0") # eol
     add_line(".fill 256, 1")
     next
 }

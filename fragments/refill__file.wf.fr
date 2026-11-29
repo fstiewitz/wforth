@@ -2,9 +2,10 @@
 : refill
     source-id -1 = if 0 exit then
     (source-str)
-    dup dup 3 cells + swap 2 cells + ! \ set pointer
+    dup dup 4 cells + swap 2 cells + ! \ set pointer
     dup cell+ 0 swap ! \ set >in
-    dup 3 cells + 254
+    dup 4 cells + 254
     source-id
-    read-line 0= and
-    rot rot swap ! ;
+    read-line 0= over
+    (source-str) 3 cells + !
+    and rot rot swap ! ;
