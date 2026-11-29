@@ -10,11 +10,26 @@ parse-name
             if execute else compile, then
         else drop execute then
     else
-        over c@ 45 = if -1 >r 1 /string else 1 >r then
+        over c@ 45 = if -1 >r 1 /string else 0 >r then
+        dup 1 > if
+            2dup + 1- c@ 46 = if
+                1- -1 >r
+            else
+                0 >r
+            then
+        else 0 >r then
         0 0 2swap >number nip if
             -13 throw
         else
-            d>s r> * state @ if postpone literal then
+            r> if
+                r> if dnegate then
+                state @ if
+                    postpone 2literal
+                then
+            else
+                d>s r> if negate then
+                state @ if postpone literal then
+            then
         then
     then
     0

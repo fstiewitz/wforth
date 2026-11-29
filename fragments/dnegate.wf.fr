@@ -1,0 +1,2 @@
+\ forth word dnegate
+: dnegate 0 0 2swap d- ;

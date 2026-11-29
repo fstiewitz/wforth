@@ -1,0 +1,3 @@
+\ forth immediate word 2literal
+: 2literal
+    swap ['] (push) dup , swap , , , ; immediate

@@ -1,0 +1,14 @@
+2literal    two_literal
+2variable   two_variable
+d+          d_plus
+d-          d_minus
+d<          d_less_than
+d=          d_equal
+d0<         d_zero_less_than
+d0=         d_zero_equal
+d2*         d_two_star
+d2/         d_two_slash
+dabs        dabs
+dmax        dmax
+dmin        dmin
+dnegate     dnegate

@@ -1,0 +1,3 @@
+\ forth word dabs
+: dabs
+    2dup d0< if dnegate then ;

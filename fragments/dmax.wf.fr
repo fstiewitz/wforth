@@ -1,0 +1,4 @@
+\ forth word dmax
+: dmax
+    >r >r 2dup r> r> 2dup >r >r d< if
+    2drop r> r> else r> r> 2drop then ;

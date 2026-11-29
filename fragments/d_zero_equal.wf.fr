@@ -1,0 +1,2 @@
+\ forth word d0=
+: d0= 0= swap 0= and ;

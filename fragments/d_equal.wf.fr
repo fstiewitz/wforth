@@ -1,0 +1,2 @@
+\ forth word d=
+: d= rot = >r = r> and ;
