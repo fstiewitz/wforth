@@ -1,0 +1,2 @@
+\ forth word d.
+: d. swap over dabs <# #s rot sign #> type space ;

@@ -1,0 +1,7 @@
+\ forth word (value1)
+: (value1)
+    cell+
+    state @ if
+        postpone literal
+        postpone !
+    else ! then ; immediate

@@ -1,0 +1,7 @@
+\ forth word m*/
+: m*/
+    >r >r
+    2dup d0< >r dabs r> r> 
+    dup 0< >r abs r>
+    rot xor r> swap >r
+    um*/mod drop r> if dnegate then ;

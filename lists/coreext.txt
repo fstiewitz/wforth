@@ -22,9 +22,12 @@ marker  marker
 of      of
 pick    pick
 roll    roll
+to      to__double  double
 to      to
 tuck    tuck
+value   value__double   double
 value   value
+(value1)    sys_value1  double
 u.r     u_dot_r
 u>      u_greater_than
 cs-roll cs_roll

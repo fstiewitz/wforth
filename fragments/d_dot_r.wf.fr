@@ -1,0 +1,4 @@
+\ forth word d.r
+: d.r
+    >r swap over dabs <# #s rot sign #>
+    r> over - spaces type ;

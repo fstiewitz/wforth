@@ -1,9 +1,14 @@
 2literal    two_literal
+2rot        two_rot
+2value      two_value
 2variable   two_variable
 d+          d_plus
 d-          d_minus
 d<          d_less_than
+du<         d_u_less_than
 d=          d_equal
+d.          d_dot
+d.r         d_dot_r
 d0<         d_zero_less_than
 d0=         d_zero_equal
 d2*         d_two_star
@@ -12,3 +17,5 @@ dabs        dabs
 dmax        dmax
 dmin        dmin
 dnegate     dnegate
+m*/         m_star_slash
+(value2)    sys_value2

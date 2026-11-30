@@ -1,0 +1,5 @@
+\ forth immediate word to
+: to
+    parse-name dup 0= if -32 throw then
+    current search-wordlist 0= if -13 throw then
+    >body dup @ execute ; immediate
