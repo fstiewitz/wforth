@@ -1,0 +1,10 @@
+\ forth word marker
+: marker
+    here create current @ @ , , does>
+    begin
+        (required) @ over >
+    while
+        (required) @ @ (required) !
+    repeat
+    dup @ current !
+    cell+ @ (here) ! ;
