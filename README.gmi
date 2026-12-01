@@ -23,7 +23,11 @@ all profiles implement a subset of word lists defined in 'lists/'.
 
 all profiles implement 'core', which contains the words listed in the section below.
 
-'wforth' and 'wforth-maxtext' implement 'linux', which contains words in the format 'sys-linux-CALL' where 'CALL' is the name of a syscall (like 'sys-linux-open', 'sys-linux-mmap', 'sys-linux-epoll_wait', etc.).
+- wforth: core coreext double file linux memory string
+
+## limitations
+
+- s\" is listed as a file word, not coreext
 
 ## porting
 
