@@ -2,4 +2,3 @@ blank       blank
 search      search
 sliteral    sliteral
 -trailing   minus_trailing
-unescape    unescape
