@@ -1,0 +1,8 @@
+\ forth immediate word sliteral
+: sliteral
+    postpone (str)
+    dup ,
+    begin ?dup while
+        over c@ c,
+        1 /string
+    repeat drop align ; immediate

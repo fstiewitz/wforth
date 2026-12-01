@@ -1,0 +1,9 @@
+\ forth immediate word s"
+: s"
+    34 (parse-name)
+    state @ if
+        postpone sliteral
+    else
+        dup >r (next-s") dup >r swap move
+        r> r>
+    then ; immediate

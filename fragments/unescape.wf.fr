@@ -1,0 +1,13 @@
+\ forth word unescape
+: unescape
+    dup >r >r begin ?dup while
+        over c@ dup r@ c!
+        37 = if
+            1 /string
+            r> 1+ dup 37 swap c!
+            1+ >r
+        else
+            1 /string
+            r> 1+ >r
+        then
+    repeat drop r> r> swap over - ;

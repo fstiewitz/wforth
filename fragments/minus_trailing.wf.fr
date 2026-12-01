@@ -1,0 +1,12 @@
+\ forth word -trailing
+: -trailing
+    dup if
+        over >r + 1-
+        begin
+            dup r@ = invert
+        while
+            dup c@ bl = invert if r> swap over - 1+ exit then
+            1-
+        repeat
+        r> drop 0
+    then ;

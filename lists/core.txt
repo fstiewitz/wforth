@@ -159,7 +159,9 @@ rp!     rp_store
 rp@     rp_fetch
 rshift rshift
 #s      number_s
+s"      s_string__file_string   file string
 s"      s_string__file  file
+s"      s_string__string    string
 s"      s_string
 s>d     s_to_d
 search-wordlist search_wordlist

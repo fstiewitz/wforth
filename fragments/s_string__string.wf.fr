@@ -1,0 +1,5 @@
+\ forth immediate word s"
+: s"
+    34 (parse-name)
+    postpone sliteral
+; immediate
