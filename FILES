@@ -160,6 +160,7 @@ fragments/include_file.wf.fr
 fragments/included.wf.fr
 fragments/interpret.wf.fr
 fragments/interpret_step.wf.fr
+fragments/interpret_step__double.wf.fr
 fragments/invert.wf.fr
 fragments/is.wf.fr
 fragments/is_immediate.wf.fr
@@ -997,6 +998,7 @@ test/src/fp/runfptests.fth
 test/src/fp/to-float-test.4th
 test/src/fp/ttester.fs
 test/src/localstest.fth
+test/src/memorytest-norep.fth
 test/src/memorytest.fth
 test/src/prelimtest.fth
 test/src/required-helper1.fth
