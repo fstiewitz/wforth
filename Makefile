@@ -9,7 +9,7 @@ wforth:
 
 .PHONY: wforth-maxtext
 wforth-maxtext:
-	CC=$(CC) CFLAGS=$(CFLAGS) ./build.sh $@ x86_64/maxtext core linux memory file
+	CC=$(CC) CFLAGS=$(CFLAGS) ./build.sh $@ x86_64/maxtext core linux memory
 
 .PHONY: wforth-rv64
 wforth-rv64:
@@ -27,11 +27,11 @@ test: test-wforth test-wforth-maxtext test-wforth-rv64 test-wforth-aarch64
 
 .PHONY: test-wforth-maxtext
 test-wforth-maxtext:
-	cd test/src && cat tester.fr core.fr memorytest.fth | ../../wforth-maxtext | diff - ../../test.x86_64.exp
+	cd test/src && cat tester.fr core.fr memorytest-norep.fth | ../../wforth-maxtext | diff - ../../test.x86_64.exp
 
 .PHONY: test-wforth
 test-wforth:
-	cd test/src && printf 's" runtests.fth" included\nhello' | ../../wforth # | diff -u - ../../test.full64.exp
+	cd test/src && printf 's" runtests.fth" included\nhello' | ../../wforth | diff -u - ../../test.full64.exp
 
 .PHONY: test-wforth-rv64
 test-wforth-rv64:

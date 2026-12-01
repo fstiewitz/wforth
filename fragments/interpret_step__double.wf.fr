@@ -1,0 +1,38 @@
+\ forth word interpret-step
+: interpret-step
+parse-name
+\    2dup type cr
+2dup (abort-msg) 2!
+?dup if
+    2dup current search-wordlist ?dup if
+        2swap 2drop
+        1+ state @ if
+            if execute else compile, then
+        else drop execute then
+    else
+        over c@ 45 = if -1 >r 1 /string else 0 >r then
+        dup 1 > if
+            2dup + 1- c@ 46 = if
+                1- -1 >r
+            else
+                0 >r
+            then
+        else 0 >r then
+        0 0 2swap >number nip if
+            -13 throw
+        else
+            r> if
+                r> if dnegate then
+                state @ if
+                    postpone 2literal
+                then
+            else
+                d>s r> if negate then
+                state @ if postpone literal then
+            then
+        then
+    then
+    0
+else
+    drop 1
+then ;

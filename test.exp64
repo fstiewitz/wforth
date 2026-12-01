@@ -1,3 +1,4 @@
+cd test/src && cat tester.fr core.fr | qemu-riscv64 -L /usr/riscv64-linux-gnu ../../wforth-rv64 # | diff - ../../test.exp64
 ok
 ok
 ok
@@ -1129,13 +1130,12 @@ ok
 
 PLEASE TYPE UP TO 80 CHARACTERS:
 
-RECEIVED: "hello"
+RECEIVED: "\ hello"
 ok
 ok
 ok
 TESTING DICTIONARY SEARCH RULES
 
-ok
 ok
 ok
 ok

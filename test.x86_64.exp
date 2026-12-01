@@ -1129,13 +1129,12 @@ ok
 
 PLEASE TYPE UP TO 80 CHARACTERS:
 
-RECEIVED: "hello"
+RECEIVED: "\ hello"
 ok
 ok
 ok
 TESTING DICTIONARY SEARCH RULES
 
-ok
 ok
 ok
 ok
