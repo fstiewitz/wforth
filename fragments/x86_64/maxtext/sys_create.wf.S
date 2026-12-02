@@ -15,7 +15,7 @@
 
     movq .hereptr(%rip), %rsi
     leaq sys_current(%rip), %rdx
-    leaq current(%rip), %rcx
+    leaq forth_wordlist(%rip), %rcx
     movq %rsi, 8(%rdx)
     movq 8(%rcx), %rcx
     movq %rcx, (%rsi)

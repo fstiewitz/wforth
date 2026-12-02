@@ -1,4 +1,4 @@
 \ forth word (finish)
 : (finish) (current) dup cell+ @
     if dup cell+ 0 swap ! @ name>word
-    else @ current ! then ;
+    else @ get-current ! then ;

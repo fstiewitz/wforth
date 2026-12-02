@@ -2,6 +2,9 @@
 : quit
 (quit)
 decimal
+forth-wordlist dup cell+ @ swap !
+defined?~ set-order -1 set-order
+defined?~ (required) 0 (required) !
 postpone [
 begin
     refill

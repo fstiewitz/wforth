@@ -1,0 +1,7 @@
+\ forth word order
+: order
+    (wordlists) cell+ dup @ swap cell+ swap
+    begin ?dup while
+        over . cr
+        1- swap cell+ swap
+    repeat drop ;

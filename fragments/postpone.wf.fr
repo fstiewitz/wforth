@@ -2,7 +2,7 @@
 : postpone
 parse-name ?dup if
     2dup (abort-msg) 2!
-    current search-wordlist ?dup if
+    search-order ?dup if
         -1 = if
             postpone literal
             postpone compile,

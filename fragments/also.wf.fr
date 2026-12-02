@@ -1,0 +1,2 @@
+\ forth word also
+: also get-order over swap 1+ set-order ;

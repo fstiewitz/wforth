@@ -1,0 +1,2 @@
+\ forth word (wordlists)
+10 cells buffer: (wordlists)

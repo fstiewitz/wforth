@@ -42,6 +42,9 @@ function compile() {
             fnh($(i+1), 0)
             add_line(cmd["put-cell"] " .docol")
             i = i + 1
+        } else if($(i)=="defined?~") {
+            if(!($(i+1) in canon)) return;
+            i = i + 1
         } else if($(i)=="\\") {
             return;
         } else if($(i)=="(") {
@@ -154,13 +157,14 @@ function compile() {
     current = ""
     st = 0
     doesno = 0
-    canon["current"] = "current"
+    canon["forth-wordlist"] = "forth_wordlist"
     canon["(source-str)"] = "sys_source_str"
     canon["state"] = "state"
     canon["(errno)"] = "sys_errno"
-    fnh("current", 2)
+    fnh("forth-wordlist", 2)
     add_line(cmd["put-cell"] " .variable")
     m=LC
+    add_line("")
     add_line("")
     fnh("(source-str)", 2)
     add_line(cmd["put-cell"] " .variable")
@@ -173,6 +177,7 @@ function compile() {
 }
 /MEM END/ {
     lines[m] = cmd["put-cell"] " .name." current
+    lines[m+1] = cmd["put-cell"] " .name." current
     m=0
     for(i=0;i<LC;++i) {
         print lines[i]

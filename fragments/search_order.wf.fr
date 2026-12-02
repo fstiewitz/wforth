@@ -1,0 +1,2 @@
+\ forth word search-order
+: search-order get-current search-wordlist ;

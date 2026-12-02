@@ -3,7 +3,7 @@
     align
     here (current) !
     (current) cell+ 0 swap !
-    current @ ,
+    get-current @ ,
     0 c,
     align
     0 ,

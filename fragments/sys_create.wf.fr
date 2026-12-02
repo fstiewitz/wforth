@@ -4,7 +4,7 @@ align
 parse-name ?dup if
     here (current) !
     (current) cell+ 0 swap !
-    current @ ,
+    get-current @ ,
     begin
         ?dup
     while

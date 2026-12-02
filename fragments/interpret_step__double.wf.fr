@@ -4,7 +4,7 @@ parse-name
 \    2dup type cr
 2dup (abort-msg) 2!
 ?dup if
-    2dup current search-wordlist ?dup if
+    2dup search-order ?dup if
         2swap 2drop
         1+ state @ if
             if execute else compile, then

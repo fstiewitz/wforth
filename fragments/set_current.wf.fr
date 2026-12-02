@@ -1,0 +1,2 @@
+\ forth word set-current
+: set-current (wordlists) ! ;

@@ -1,6 +1,6 @@
 \ forth word words
 : words
-current @
+get-current
 begin
     ?dup
 while

@@ -1,0 +1,2 @@
+\ forth word forth
+: forth forth-wordlist 1 set-order definitions ;

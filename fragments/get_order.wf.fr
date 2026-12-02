@@ -1,0 +1,6 @@
+\ forth word get-order
+: get-order
+    (wordlists) cell+ @ dup >r begin ?dup while
+        (wordlists) over cells + cell+ @
+        swap 1-
+    repeat r> ;

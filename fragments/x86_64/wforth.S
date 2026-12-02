@@ -101,4 +101,4 @@ main:
     .quad WFORTH_INFO2
     .quad memoryend
 .section .data.mem
-.globl current
+.globl forth_wordlist

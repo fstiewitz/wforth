@@ -102,6 +102,8 @@ fill fill
 find find
 (finish)    sys_finish
 fm/mod      fm_slash_mod
+get-current get_current__search search
+get-current get_current
 (handler)   sys_handler
 (here)      sys_here
 here here
@@ -165,6 +167,8 @@ s"      s_string__file  file
 s"      s_string__string    string
 s"      s_string
 s>d     s_to_d
+search-order    search_order__search    search
+search-order    search_order
 search-wordlist search_wordlist
 (sign)  sys_sign
 sign sign

@@ -1,0 +1,3 @@
+\ forth word definitions
+: definitions
+    (wordlists) 2 cells + @ (wordlists) ! ;

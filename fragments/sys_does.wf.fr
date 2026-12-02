@@ -1,6 +1,6 @@
 \ forth word (does)
 : (does)
-current @ name>word
+get-current @ name>word
 dup 1 cells - dup @ 1 and swap ! \ clear flags
 dup ['] (doing) @ swap ! \ set code
 2 cells + dup rot swap - swap ! \ set jmp addr

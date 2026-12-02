@@ -1,0 +1,13 @@
+\ forth word set-order
+: set-order
+    dup -1 = if drop
+        1 (wordlists) cell+ !
+        forth-wordlist dup (wordlists) 2 cells + !
+        (wordlists) !
+        exit
+    then
+    dup (wordlists) cell+ dup >r ! r> cell+
+    begin over while
+        rot over !
+        cell+ swap 1- swap
+    repeat 2drop ;

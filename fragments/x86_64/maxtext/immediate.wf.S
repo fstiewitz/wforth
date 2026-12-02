@@ -1,6 +1,6 @@
 // native word .immediate immediate
 .immediate:
-    leaq current(%rip), %rdi
+    leaq forth_wordlist(%rip), %rdi
     movq 8(%rdi), %rdi
     addq $8, %rdi
     call .ntw

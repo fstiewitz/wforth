@@ -18,8 +18,6 @@ endcase endcase
 endof   endof
 erase   erase
 holds   holds
-marker  marker__file    file
-marker  marker
 of      of
 pick    pick
 roll    roll
