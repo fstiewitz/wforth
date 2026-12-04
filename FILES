@@ -76,6 +76,7 @@ fragments/align.wf.fr
 fragments/aligned.wf.fr
 fragments/allocate.wf.c
 fragments/allot.wf.fr
+fragments/also.wf.fr
 fragments/base.wf.fr
 fragments/begin.wf.fr
 fragments/bin.wf.fr
@@ -123,6 +124,7 @@ fragments/decimal.wf.fr
 fragments/defer.wf.fr
 fragments/defer_fetch.wf.fr
 fragments/defer_store.wf.fr
+fragments/definitions.wf.fr
 fragments/delete_file.wf.fr
 fragments/dmax.wf.fr
 fragments/dmin.wf.fr
@@ -147,7 +149,11 @@ fragments/fill.wf.fr
 fragments/find.wf.fr
 fragments/flush_file.wf.fr
 fragments/fm_slash_mod.wf.fr
+fragments/forth.wf.fr
 fragments/free.wf.c
+fragments/get_current.wf.fr
+fragments/get_current__search.wf.fr
+fragments/get_order.wf.fr
 fragments/here.wf.fr
 fragments/hex.wf.fr
 fragments/hold.wf.fr
@@ -173,8 +179,6 @@ fragments/line_comment.wf.fr
 fragments/literal.wf.fr
 fragments/loop.wf.fr
 fragments/m_star_slash.wf.fr
-fragments/marker.wf.fr
-fragments/marker__file.wf.fr
 fragments/minus_trailing.wf.fr
 fragments/mod.wf.fr
 fragments/move.wf.fr
@@ -189,13 +193,16 @@ fragments/number_s.wf.fr
 fragments/of.wf.fr
 fragments/one_minus.wf.fr
 fragments/one_plus.wf.fr
+fragments/only.wf.fr
 fragments/open_file.wf.fr
+fragments/order.wf.fr
 fragments/over.wf.fr
 fragments/pad.wf.fr
 fragments/parse_name.wf.fr
 fragments/plus_loop.wf.fr
 fragments/plus_store.wf.fr
 fragments/postpone.wf.fr
+fragments/previous.wf.fr
 fragments/q_do.wf.fr
 fragments/q_dup.wf.fr
 fragments/quit.wf.fr
@@ -283,8 +290,12 @@ fragments/s_string__file_string.wf.fr
 fragments/s_string__string.wf.fr
 fragments/s_to_d.wf.fr
 fragments/save_input.wf.fr
+fragments/search_order.wf.fr
+fragments/search_order__search.wf.fr
 fragments/search_wordlist.wf.fr
 fragments/semi_colon.wf.fr
+fragments/set_current.wf.fr
+fragments/set_order.wf.fr
 fragments/sign.wf.fr
 fragments/slash.wf.fr
 fragments/slash_mod.wf.fr
@@ -683,6 +694,7 @@ fragments/sys_str.wf.fr
 fragments/sys_value1.wf.fr
 fragments/sys_value2.wf.fr
 fragments/sys_word.wf.fr
+fragments/sys_wordlists.wf.fr
 fragments/then.wf.fr
 fragments/throw.wf.fr
 fragments/tick.wf.fr
@@ -778,6 +790,7 @@ fragments/w_o.wf.fr
 fragments/while.wf.fr
 fragments/within.wf.fr
 fragments/word.wf.fr
+fragments/wordlist.wf.fr
 fragments/words.wf.fr
 fragments/write_file.wf.fr
 fragments/write_line.wf.fr
@@ -965,6 +978,7 @@ lists/double.txt
 lists/file.txt
 lists/linux.txt
 lists/memory.txt
+lists/search.txt
 lists/string.txt
 stat_offsets.c
 table.json

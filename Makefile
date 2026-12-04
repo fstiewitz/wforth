@@ -31,7 +31,7 @@ test-wforth-maxtext:
 
 .PHONY: test-wforth
 test-wforth:
-	cd test/src && printf 's" runtests.fth" included\nhello' | ../../wforth # | diff -u - ../../test.full64.exp
+	cd test/src && printf 's" runtests.fth" included\nhello' | ../../wforth | diff -u - ../../test.full64.exp
 
 .PHONY: test-wforth-rv64
 test-wforth-rv64:

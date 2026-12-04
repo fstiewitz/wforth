@@ -117,7 +117,6 @@ TESTING HEX   (contributed by James Bowman)
 TESTING WITHIN   (contributed by James Bowman)
 TESTING UNUSED  (contributed by James Bowman & Peter Knaggs)
 TESTING AGAIN   (contributed by James Bowman)
-TESTING MARKER   (contributed by James Bowman)
 TESTING ?DO
 TESTING BUFFER:
 TESTING VALUE TO
@@ -246,6 +245,17 @@ TESTING failure of RESIZE and ALLOCATE (unlikely to be enough memory)
 TESTING @  and ! work in ALLOCATEd memory (provided by Peter Knaggs)
 
 End of Memory-Allocation word tests
+TESTING Search-order word set
+TESTING FORTH-WORDLIST GET-ORDER SET-ORDER
+TESTING ALSO ONLY FORTH
+TESTING GET-CURRENT SET-CURRENT WORDLIST (simple)
+TESTING minimum search order list contains FORTH-WORDLIST and SET-ORDER
+TESTING GET-ORDER SET-ORDER with 0 and -1 number of wids argument
+TESTING DEFINITIONS PREVIOUS
+TESTING SEARCH-WORDLIST WORDLIST FIND
+TESTING new definitions are put into the correct wordlist
+
+End of Search Order word tests
 TESTING String word set
 TESTING -TRAILING
 TESTING /STRING
@@ -271,7 +281,7 @@ File-access             0
 Locals                  -
 Memory-allocation       0
 Programming-tools       -
-Search-order            -
+Search-order            0
 String                  0
 ---------------------------
 Total                   0

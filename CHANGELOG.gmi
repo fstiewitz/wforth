@@ -1,4 +1,7 @@
 # wforth changelog
+## 0.0.3 - search
+- added 'search' word list
+- removed 'marker', 'unescape', 'replaces' and 'substitute'
 ## 0.0.2 - more word lists
 - added 'coreext', 'file', 'memory', 'double', 'string' and 'linux' word lists
 - new word lists only available in x86_64 wforth target right now
