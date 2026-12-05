@@ -1,0 +1,7 @@
+\ forth word traverse-wordlist
+: traverse-wordlist
+    @ begin ?dup while
+        2dup >r >r
+        swap execute 0= if r> r> 2drop exit then
+        r> r> @
+    repeat drop ;

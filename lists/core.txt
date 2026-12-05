@@ -136,7 +136,7 @@ min min
 mod mod
 move move
 name>string name_to_string
-name>word   name_to_word
+name>interpret   name_to_interpret
 negate negate
 nip nip
 >number to_number

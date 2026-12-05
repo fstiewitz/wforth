@@ -1,0 +1,6 @@
+\ forth word synonym
+: synonym
+    create immediate
+    parse-name get-current @ search-wordlist 0= if -13 throw then ,
+    does>
+        @ state @ 0= over ?immediate or if execute else compile, then ;

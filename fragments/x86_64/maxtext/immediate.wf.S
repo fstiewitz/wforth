@@ -3,7 +3,7 @@
     leaq forth_wordlist(%rip), %rdi
     movq 8(%rdi), %rdi
     addq $8, %rdi
-    call .ntw
+    call .nti
     addq $8, %rdi
     call .doalignsub
     orq $1, -8(%rdi)

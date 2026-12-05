@@ -1,0 +1,2 @@
+\ forth immediate word [undefined]
+: [undefined] parse-name search-order dup if nip then 0= ; immediate 

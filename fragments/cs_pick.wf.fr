@@ -1,0 +1,2 @@
+\ forth word cs-pick
+: cs-pick pick ;

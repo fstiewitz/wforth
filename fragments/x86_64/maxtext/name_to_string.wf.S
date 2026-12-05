@@ -3,7 +3,7 @@
     pop %rdi
     addq $8, %rdi
     movq %rdi, %rsi
-    call .ntw
+    call .nti
     subq $1, %rdi
     push %rsi
     subq %rsi, %rdi

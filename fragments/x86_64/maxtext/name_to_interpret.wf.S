@@ -1,17 +1,17 @@
-// native word .nametoword name>word
-.nametoword:
+// native word .nametointerpret name>interpret
+.nametointerpret:
     pop %rdi
     addq $8, %rdi
     movq %rdi, %rsi
-    call .ntw
+    call .nti
     addq $8, %rdi
     push %rdi
     jmp .doaligned
-.ntw:
+.nti:
     movb (%rdi), %al
     addq $1, %rdi
     cmp $0, %al
-    je .ntw1
-    jmp .ntw
-.ntw1:
+    je .nti1
+    jmp .nti
+.nti1:
     ret

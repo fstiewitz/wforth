@@ -1,0 +1,11 @@
+\ forth immediate word [else]
+: [else]
+    1 begin
+        begin parse-name ?dup while
+2dup (string-word) [if] compare-nocase 0= if 2drop 1+ else
+2dup (string-word) [else] compare-nocase 0= if 2drop 1- dup if 1+ then else
+(string-word) [then] compare-nocase 0= if 1- then then then
+?dup 0= if exit then
+        repeat drop
+        refill 0=
+    until drop ; immediate

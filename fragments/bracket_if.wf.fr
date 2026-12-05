@@ -1,0 +1,2 @@
+\ forth immediate word [if]
+: [if] 0= if postpone [else] then ; immediate

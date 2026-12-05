@@ -4,7 +4,7 @@ get-current
 begin
     ?dup
 while
-    dup name>word
+    dup name>interpret
     dup ?immediate if (string-word) I type else space then
     ?variable if (string-word) V type else space then
     space

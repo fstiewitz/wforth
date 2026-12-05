@@ -1,0 +1,4 @@
+\ forth word name>compile
+: name>compile
+    name>interpret
+    dup ?immediate if ['] execute else ['] compile, then ;

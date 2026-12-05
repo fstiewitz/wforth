@@ -1,0 +1,9 @@
+[defined]   bracket_defined
+[else]      bracket_else
+[if]        bracket_if
+[then]      bracket_then
+[undefined] bracket_undefined
+cs-pick     cs_pick
+name>compile    name_to_compile
+synonym     synonym
+traverse-wordlist   traverse_wordlist

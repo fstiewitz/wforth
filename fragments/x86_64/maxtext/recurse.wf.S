@@ -3,7 +3,7 @@
     leaq sys_current(%rip), %rdi
     movq 8(%rdi), %rdi
     addq $8, %rdi
-    call .ntw
+    call .nti
     addq $8, %rdi
     call .doalignsub
     push %rdi
