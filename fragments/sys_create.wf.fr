@@ -1,17 +1,12 @@
 \ forth word (create)
 : (create)
-align
 parse-name ?dup if
+    0 c,
+    begin dup here + 1 cells mod while 0 c, repeat
+    here swap dup allot move
     here (current) !
     (current) cell+ 0 swap !
     get-current @ ,
-    begin
-        ?dup
-    while
-        over c@ c,
-        1 /string
-    repeat drop 0 c,
-    align
     ,
     state 1 cells - @ ,
 else

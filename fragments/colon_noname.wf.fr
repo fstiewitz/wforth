@@ -1,11 +1,9 @@
 \ forth word :noname
 : :noname
-    align
-    here (current) !
-    (current) cell+ 0 swap !
-    get-current @ ,
     0 c,
-    align
+    begin here 1 cells mod while 0 c, repeat
+    here (current) !
+    get-current @ ,
     0 ,
     ['] create @ ,
     -1 (current) cell+ !

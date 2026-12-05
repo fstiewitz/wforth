@@ -14,19 +14,24 @@ function getcanon(n) {
     return canon[n]
 }
 
-function fnh(n, fl) {
+function fnh(n, fl  , i) {
     h = n
     gsub(/\\/, "\\\\", n)
     gsub(/"/, "\\\"", n)
     add_line(cmd["align-cellsize"])
+    i = 1
+    add_line(".byte 0")
+    while((i + length(n)) % cmd["cell-size"]) {
+        ++i;
+        add_line(".byte 0")
+    }
+    add_line(".ascii \"" n "\"")
     add_line("\".name." getcanon(h) "\":")
     if(current == "") {
         add_line(cmd["put-cell"] " 0")
     } else {
         add_line(cmd["put-cell"] " .name." current)
     }
-    add_line(".asciz \"" n "\"")
-    add_line(cmd["align-cellsize"])
     fns[getcanon(h)] = LC
     add_line(cmd["put-cell"] " " fl)
     add_line(getcanon(h) ":")
