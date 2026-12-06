@@ -245,6 +245,22 @@ TESTING failure of RESIZE and ALLOCATE (unlikely to be enough memory)
 TESTING @  and ! work in ALLOCATEd memory (provided by Peter Knaggs)
 
 End of Memory-Allocation word tests
+TESTING AHEAD
+TESTING [IF] [ELSE] [THEN]
+TESTING immediacy of [IF] [ELSE] [THEN]
+TESTING [IF] and [ELSE] carry out a text scan by parsing and discarding words
+TESTING [ELSE] and [THEN] without a preceding [IF]
+TESTING CS-PICK and CS-ROLL
+TESTING [DEFINED] [UNDEFINED]
+TESTING N>R NR>
+TESTING SYNONYM
+\? TESTING TRAVERSE-WORDLIST NAME>COMPILE NAME>INTERPRET NAME>STRING
+
+NAME>INTERPRET returns an execution token for all
+core words with undefined interpretation semantics.
+So NAME>INTERPRET returning 0 is untested.
+
+End of Programming Tools word tests
 TESTING Search-order word set
 TESTING FORTH-WORDLIST GET-ORDER SET-ORDER
 TESTING ALSO ONLY FORTH
@@ -280,7 +296,7 @@ Facility                -
 File-access             0
 Locals                  -
 Memory-allocation       0
-Programming-tools       -
+Programming-tools       0
 Search-order            0
 String                  0
 ---------------------------

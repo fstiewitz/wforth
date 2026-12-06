@@ -2,9 +2,6 @@
 .recurse:
     leaq sys_current(%rip), %rdi
     movq 8(%rdi), %rdi
-    addq $8, %rdi
-    call .nti
-    addq $8, %rdi
-    call .doalignsub
+    addq $16, %rdi
     push %rdi
     jmp .comma

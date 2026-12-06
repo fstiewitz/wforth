@@ -28,6 +28,7 @@ all profiles implement 'core', which contains the words listed in the section be
 ## limitations
 
 - s\" is listed as a file word, not coreext
+- see is available as an external script (see.fth)
 - marker is not included
 - unescape, replaces and substitute are not included
 
