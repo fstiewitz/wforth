@@ -1,3 +1,4 @@
+.s          dot_s
 [defined]   bracket_defined
 [else]      bracket_else
 [if]        bracket_if

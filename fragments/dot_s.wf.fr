@@ -1,0 +1,5 @@
+\ forth word .s
+: .s
+    depth dup
+    begin dup while 1- rot >r repeat
+    begin 2dup > while dup . r> dup . cr rot rot 1+ repeat 2drop ;
