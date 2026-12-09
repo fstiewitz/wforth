@@ -1,0 +1,25 @@
+\ forth word dump
+: dump ( c-addr u -- )
+    base @ >r hex
+    over + swap
+    1 cells 1- invert and
+    begin
+        2dup <>
+    while
+        dup 16 u.r space
+        dup 8 begin ?dup while
+            over c@ 0 <# # # #> type space
+        1 /string repeat drop
+        space
+        8 begin ?dup while
+            over c@
+            dup 32 127 within if
+                emit
+            else
+                drop 46 emit
+            then
+        1 /string repeat
+        cr
+    repeat 2drop
+    r> base ! ;
+    

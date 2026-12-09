@@ -5,6 +5,7 @@
 [then]      bracket_then
 [undefined] bracket_undefined
 cs-pick     cs_pick
+dump        dump
 name>compile    name_to_compile
 synonym     synonym
 traverse-wordlist   traverse_wordlist
