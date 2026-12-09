@@ -1,4 +1,7 @@
 # wforth changelog
+## 0.0.4 - tools
+- added 'tools' word list
+- updated word format
 ## 0.0.3 - search
 - added 'search' word list
 - removed 'marker', 'unescape', 'replaces' and 'substitute'

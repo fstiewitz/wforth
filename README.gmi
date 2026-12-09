@@ -23,7 +23,7 @@ all profiles implement a subset of word lists defined in 'lists/'.
 
 all profiles implement 'core', which contains the words listed in the section below.
 
-- wforth: core coreext double file linux memory string search
+- wforth: core coreext double file linux memory string search tools
 
 ## limitations
 

@@ -83,8 +83,13 @@ fragments/bin.wf.fr
 fragments/bl.wf.fr
 fragments/blank.wf.fr
 fragments/bracket_char.wf.fr
+fragments/bracket_defined.wf.fr
+fragments/bracket_else.wf.fr
+fragments/bracket_if.wf.fr
 fragments/bracket_number.wf.fr
+fragments/bracket_then.wf.fr
 fragments/bracket_tick.wf.fr
+fragments/bracket_undefined.wf.fr
 fragments/buffer.wf.fr
 fragments/c_comma.wf.fr
 fragments/c_string.wf.fr
@@ -110,6 +115,7 @@ fragments/count.wf.fr
 fragments/cr.wf.fr
 fragments/create.wf.fr
 fragments/create_file.wf.fr
+fragments/cs_pick.wf.fr
 fragments/cs_roll.wf.fr
 fragments/d_dot.wf.fr
 fragments/d_dot_r.wf.fr
@@ -134,7 +140,9 @@ fragments/does_to.wf.fr
 fragments/dot.wf.fr
 fragments/dot_comment.wf.fr
 fragments/dot_r.wf.fr
+fragments/dot_s.wf.fr
 fragments/dot_string.wf.fr
+fragments/dump.wf.fr
 fragments/else.wf.fr
 fragments/endcase.wf.fr
 fragments/endof.wf.fr
@@ -182,8 +190,9 @@ fragments/m_star_slash.wf.fr
 fragments/minus_trailing.wf.fr
 fragments/mod.wf.fr
 fragments/move.wf.fr
+fragments/name_to_compile.wf.fr
+fragments/name_to_interpret.wf.fr
 fragments/name_to_string.wf.fr
-fragments/name_to_word.wf.fr
 fragments/negate.wf.fr
 fragments/nip.wf.fr
 fragments/no_codegen-c.sh
@@ -307,6 +316,7 @@ fragments/space.wf.fr
 fragments/spaces.wf.fr
 fragments/star_slash.wf.fr
 fragments/state.wf.fr
+fragments/synonym.wf.fr
 fragments/sys_abort_msg.wf.fr
 fragments/sys_create.wf.fr
 fragments/sys_current.wf.fr
@@ -704,6 +714,7 @@ fragments/to_body.wf.fr
 fragments/to_cstr.wf.fr
 fragments/to_in.wf.fr
 fragments/to_number.wf.fr
+fragments/traverse_wordlist.wf.fr
 fragments/tuck.wf.fr
 fragments/two_drop.wf.fr
 fragments/two_dup.wf.fr
@@ -872,8 +883,8 @@ fragments/x86_64/maxtext/line_comment.wf.S
 fragments/x86_64/maxtext/literal.wf.S
 fragments/x86_64/maxtext/mod.wf.S
 fragments/x86_64/maxtext/move.wf.S
+fragments/x86_64/maxtext/name_to_interpret.wf.S
 fragments/x86_64/maxtext/name_to_string.wf.S
-fragments/x86_64/maxtext/name_to_word.wf.S
 fragments/x86_64/maxtext/negate.wf.S
 fragments/x86_64/maxtext/nip.wf.S
 fragments/x86_64/maxtext/number_bracket.wf.S
@@ -980,6 +991,8 @@ lists/linux.txt
 lists/memory.txt
 lists/search.txt
 lists/string.txt
+lists/tools.txt
+see.fth
 stat_offsets.c
 table.json
 test.exp64
