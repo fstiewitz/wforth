@@ -1,6 +1,6 @@
 // native word .cbye bye
 .cbye:
-    ld a0, (sp)
+    mv a0, x0
     mv sp, s7
     addi sp, sp, 24
     ld ra, -8(sp)

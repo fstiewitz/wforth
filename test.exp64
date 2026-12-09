@@ -1,4 +1,3 @@
-cd test/src && cat tester.fr core.fr | qemu-riscv64 -L /usr/riscv64-linux-gnu ../../wforth-rv64 # | diff - ../../test.exp64
 ok
 ok
 ok

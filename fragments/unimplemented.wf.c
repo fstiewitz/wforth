@@ -7,10 +7,10 @@ struct lnk_t {
     char name[];
 };
 
-extern char *current[];
+extern char *forth_wordlist[];
 void unimplemented(char ***x) {
     char *w = (char*)*x;
-    struct lnk_t *s = (void*)current[1];
+    struct lnk_t *s = (void*)forth_wordlist[1];
     while((char*)s > w) {
         s = s->link;
     }
