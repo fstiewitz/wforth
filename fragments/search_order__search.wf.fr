@@ -1,6 +1,6 @@
 \ forth word search-order
 : search-order
-    (wordlists) cell+ dup @ swap cell+ swap
+    (wordlists) 2 cells + dup @ swap cell+ swap
     begin ?dup while
         >r dup >r @ >r 2dup r> search-wordlist ?dup if
             r> r> 2drop rot drop rot drop exit

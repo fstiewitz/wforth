@@ -1,2 +1,6 @@
 \ forth word wordlist
-: wordlist align here 1 cells allot dup 0 swap ! ;
+: wordlist align
+    here 2 cells allot
+    dup 0 swap !
+    (wordlists) cell+ @ over cell+ !
+    dup (wordlists) cell+ ! ;

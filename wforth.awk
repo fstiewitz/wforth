@@ -170,6 +170,7 @@ function compile() {
     add_line(cmd["put-cell"] " .variable")
     m=LC
     add_line("")
+    add_line(cmd["put-cell"] " 0")
     add_line("")
     fnh("(source-str)", 2)
     add_line(cmd["put-cell"] " .variable")
@@ -182,7 +183,7 @@ function compile() {
 }
 /MEM END/ {
     lines[m] = cmd["put-cell"] " .name." current
-    lines[m+1] = cmd["put-cell"] " .name." current
+    lines[m+2] = cmd["put-cell"] " .name." current
     m=0
     for(i=0;i<LC;++i) {
         print lines[i]

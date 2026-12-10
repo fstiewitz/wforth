@@ -12,17 +12,14 @@
     again ;
 [defined] (wordlists) [if]
 : (closest-word) ( c-addr -- nt )
-    (wordlists) cell+ dup @ swap cell+ swap
+    (wordlists) cell+ @
     0 >r
-    begin ?dup while >r \ c-addr wlp r: ... n l
-        2dup @ (closest-word-in-list) ?dup if
-            r> r> rot >r 1+ >r >r
+    begin ?dup while
+        2dup (closest-word-in-list) ?dup if
+            r> max >r
         then
-        r> 1- swap cell+ swap
-    repeat 2drop
-    ['] forth-wordlist r> begin ?dup while
-        swap r> max swap 1-
-    repeat ;
+        cell+ @
+    repeat drop r> ['] forth-wordlist max ;
 [else]
 : (closest-word) ( c-addr -- nt )
     get-current (closest-word-in-list)

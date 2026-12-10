@@ -1,6 +1,6 @@
 \ forth word order
 : order
-    (wordlists) cell+ dup @ swap cell+ swap
+    (wordlists) 2 cells + dup @ swap cell+ swap
     begin ?dup while
         over . cr
         1- swap cell+ swap
