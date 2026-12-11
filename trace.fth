@@ -1,15 +1,15 @@
 require see.fth
 : throw
 ?dup if
-    (errno) !
-    (handler) @ 2 cells -
-    dup cell+ @ (handler) !
-    dup >r @ sp! drop r>
-    dup 1 cells - @ >r
-    (errno) @
+    (handler) @
+    dup 3 cells - @ >r swap
 then ;
-: (throw) ( rp -- )
-    r> swap rp! r> drop >r ;
+: (throw) ( a-addr -- )
+    dup >r
+    2 cells - @ sp!
+    r> dup 1 cells - @ (handler) !
+    3 cells -
+    r> swap rp! >r ;
 : (catch)
     sp@ >r
     (handler) @ >r
@@ -29,15 +29,7 @@ then ;
     ." end stack trace" cr
     r> base ! ;
 : catch-trace (catch) ?dup if swap dup (trace) (throw) then ;
-: x 2 = throw ;
-: y 3 0 do i x loop ;
-: z
-    ['] y catch-trace if
-        2 . rp@ . cr
-    then ;
-: w z 99 . cr ;
-w
-
+hex
 : x 2 = throw ;
 : y 3 0 do i x loop ;
 : z
@@ -50,9 +42,18 @@ w
 w
 
 : x 2 = throw ;
-: y 4 0 do i dup x dup . + loop ;
+: y 3 0 do i x loop ;
 : z
-    0 ['] y (catch) if drop 42 else cr . cr then ;
+    ['] y catch-trace if
+        2 . rp@ . cr
+    then ;
+: w z 99 . cr ;
+w
+
+: x 2 mod throw ;
+: y 6 0 do i dup x dup . + loop ;
+: z
+    0 ['] y (catch) if 2drop 42 else cr . cr then ;
 : w z 99 . cr ;
 w
 bye
