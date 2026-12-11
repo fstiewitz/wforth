@@ -1,0 +1,3 @@
+\ forth word (throw)
+: (throw) ( sp rp -- )
+    rp! sp! ;

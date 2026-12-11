@@ -60,6 +60,7 @@ MACRO align-cellsize .balign 8
 MACRO put-cell .quad
 WFORTH_INFO2:
 .section .bss
+.balign 8
 .return_stack:
 .fill 256, 8
 .hereptr:
