@@ -5,6 +5,7 @@ decimal
 forth-wordlist dup 2 cells + @ swap !
 defined?~ set-order -1 set-order
 defined?~ (required) 0 (required) !
+defined?~ (wordlists) forth-wordlist (wordlists) cell+ !
 postpone [
 begin
     refill
