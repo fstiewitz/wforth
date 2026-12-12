@@ -1,0 +1,29 @@
+\ forth word (see)
+: (see) ( xt -- )
+    base @ >r hex
+    dup up.r
+    dup @ dup ['] create @ <> if
+        63 emit space
+        up.r cr drop
+        r> base !
+        exit
+    then
+    drop 
+    1 cells +
+    58 emit space
+    dup 3 cells - name>string type cr
+    dup cell+ begin
+        2dup <
+    while
+        over decompile ?dup if
+            -1 = if 2drop exit then
+            swap cell+ swap
+        else
+            over 0< if
+                nip rot + swap
+            else
+                >r rot dup >r
+                + cell+ max r> r> + swap
+            then
+        then
+    repeat 2drop r> base ! ;

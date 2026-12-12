@@ -60,6 +60,7 @@ bye bye
 c!      c_store
 c,      c_comma
 c@      c_fetch
+catch catch__tools  tools
 catch catch
 cell+   cell_plus
 cells cells
@@ -183,6 +184,7 @@ state   state
 /string slash_string
 swap swap
 then then
+throw throw__tools  tools
 throw throw
 true true
 type type

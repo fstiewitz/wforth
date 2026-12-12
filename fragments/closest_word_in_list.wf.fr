@@ -1,0 +1,7 @@
+\ forth word closest-word-in-list
+: closest-word-in-list ( c-addr wid -- nt | 0 )
+    @
+    begin
+        2dup < invert if nip exit then
+        @
+    again ;

@@ -1,0 +1,2 @@
+\ forth word catch-trace
+: catch-trace (catch) dup if (errno) ! dup (trace) (throw) (errno) @ then ;

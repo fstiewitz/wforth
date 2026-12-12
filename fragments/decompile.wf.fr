@@ -1,0 +1,17 @@
+\ forth word decompile
+: decompile ( a-addr -- u u 0 | 1 )
+    dup up.r
+    dup @
+    dup ['] forth-wordlist here within 0= if
+        nip 63 emit space up.r cr
+        -1 exit
+    then
+dup ['] exit = if drop 87 emit space (string-word) exit type cr drop 1 exit then
+dup ['] (push) = if drop 80 emit space cell+ @ .p cr 2 cells 2 cells 0 exit then
+dup ['] (str) = if drop
+    34 emit space
+    cell+ dup @ 2dup swap cell+ swap type 34 emit nip cr
+    2 cells + aligned dup 0 exit then
+dup ['] (br) = if drop 66 emit space cell+ dup @ swap over + up.r cr cell+ 2 cells 0 exit then
+dup ['] (jmp) = if drop 74 emit space cell+ dup @ swap over + 1 cells - up.r cr cell+ 2 cells 0 exit then
+87 emit space .p cr drop 1 cells 1 cells 0 ;

@@ -1,0 +1,11 @@
+\ forth word (trace)
+: (trace)
+    rp@ 1 cells -
+    base @ >r hex
+    (string-word) start-trace type cr
+    begin 2dup 3 cells + > invert while
+        1 cells -
+        dup @ dup 16 u.r space .p cr
+    repeat 2drop
+    (string-word) end-trace type cr
+    r> base ! ;

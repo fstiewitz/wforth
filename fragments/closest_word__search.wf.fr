@@ -1,0 +1,10 @@
+\ forth word closest-word
+: closest-word ( c-addr -- nt )
+    (wordlists) cell+ @
+    0 >r
+    begin ?dup while
+        2dup closest-word-in-list ?dup if
+            r> max >r
+        then
+        cell+ @
+    repeat drop r> ['] forth-wordlist max ;

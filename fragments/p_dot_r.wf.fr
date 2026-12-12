@@ -1,0 +1,2 @@
+\ forth word p.r
+: p.r 1 cells 2* .r space ;

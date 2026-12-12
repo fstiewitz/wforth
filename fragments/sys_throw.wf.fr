@@ -1,3 +1,7 @@
 \ forth word (throw)
-: (throw) ( sp rp -- )
-    rp! sp! ;
+: (throw) ( a-addr -- )
+    dup >r
+    2 cells - @ sp!
+    r> dup 1 cells - @ (handler) !
+    3 cells -
+    r> swap rp! >r ;

@@ -50,6 +50,9 @@ function compile() {
         } else if($(i)=="defined?~") {
             if(!($(i+1) in canon)) return;
             i = i + 1
+        } else if($(i)=="undefined?~") {
+            if($(i+1) in canon) return;
+            i = i + 1
         } else if($(i)=="\\") {
             return;
         } else if($(i)=="(") {

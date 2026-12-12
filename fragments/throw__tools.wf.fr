@@ -1,0 +1,6 @@
+\ forth word throw
+: throw
+?dup if
+    (handler) @
+    dup 3 cells - @ >r swap
+then ;

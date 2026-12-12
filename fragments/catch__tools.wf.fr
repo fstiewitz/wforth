@@ -1,0 +1,3 @@
+\ forth word catch
+: catch (catch) dup if (errno) ! (throw) (errno) @ then ;
+variable (errno)

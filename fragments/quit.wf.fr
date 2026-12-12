@@ -10,7 +10,9 @@ postpone [
 begin
     refill
 while
-    ['] interpret catch
+    ['] interpret
+defined?~ catch-trace catch-trace
+undefined?~ catch-trace catch
         dup 0= if
             drop state @ 0= if (string-word) ok type then cr
         else

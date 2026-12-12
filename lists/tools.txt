@@ -1,11 +1,24 @@
-.s          dot_s
-[defined]   bracket_defined
-[else]      bracket_else
-[if]        bracket_if
-[then]      bracket_then
-[undefined] bracket_undefined
-cs-pick     cs_pick
-dump        dump
-name>compile    name_to_compile
-synonym     synonym
-traverse-wordlist   traverse_wordlist
+.s                      dot_s
+[defined]               bracket_defined
+[else]                  bracket_else
+[if]                    bracket_if
+[then]                  bracket_then
+[undefined]             bracket_undefined
+cs-pick                 cs_pick
+dump                    dump
+name>compile            name_to_compile
+synonym                 synonym
+traverse-wordlist       traverse_wordlist
+.p                      dot_p
+closest-word            closest_word__search    search
+closest-word            closest_word
+closest-word-in-list    closest_word_in_list    search
+catch-trace             catch_trace
+(catch)                 sys_catch
+(throw)                 sys_throw
+(trace)                 sys_trace
+up.r                    up_dot_r
+p.r                     p_dot_r
+decompile               decompile
+(see)                   sys_see
+see                     see

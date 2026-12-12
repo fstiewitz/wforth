@@ -1,0 +1,4 @@
+\ forth word closest-word
+: closest-word ( c-addr -- nt )
+    get-current closest-word-in-list
+    dup 0= if drop ['] forth-wordlist then ;
