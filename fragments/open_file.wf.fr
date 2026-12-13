@@ -2,4 +2,4 @@
 : open-file
     >r 0 >cstr nip ?dup if r> drop exit then
     r> -1 sys-linux-open
-    dup 0< if 0 swap else 0 then ;
+    dup 0< if 0 swap >errno -69 else 0 then ;

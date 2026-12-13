@@ -1,0 +1,2 @@
+\ forth word (errno)
+2variable (errno)

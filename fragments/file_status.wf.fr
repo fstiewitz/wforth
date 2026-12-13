@@ -2,7 +2,7 @@
 : file-status ( c-addr u -- x ior )
     0 >cstr ?dup if nip exit then 144 + here unused + swap -
     dup >r sys-linux-newstat
-    r> swap ?dup if exit then
+    r> swap ?dup if >errno -67 exit then
     8 + @ 0 ;
 
 

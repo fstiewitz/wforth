@@ -168,7 +168,6 @@ function compile() {
     canon["forth-wordlist"] = "forth_wordlist"
     canon["(source-str)"] = "sys_source_str"
     canon["state"] = "state"
-    canon["(errno)"] = "sys_errno"
     fnh("forth-wordlist", 2)
     add_line(cmd["put-cell"] " .variable")
     m=LC

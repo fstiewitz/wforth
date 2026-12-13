@@ -1,0 +1,3 @@
+\ forth word >errno
+: >errno
+    (errno) cell+ ! ;

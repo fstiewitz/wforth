@@ -1,3 +1,4 @@
 \ forth word delete-file
 : delete-file
-    0 >cstr nip ?dup if nip exit then sys-linux-unlink ;
+    0 >cstr nip ?dup if nip exit then sys-linux-unlink
+    dup if >errno -64 then ;

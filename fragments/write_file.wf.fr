@@ -5,6 +5,6 @@
         ?dup
     while
         2dup r@ rot rot sys-linux-write
-        dup 0 < if nip nip r> drop exit then
+        dup 0 < if nip nip r> drop >errno -75 exit then
         /string
     repeat drop r> drop 0 ;

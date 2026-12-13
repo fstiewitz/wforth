@@ -5,6 +5,7 @@ linux3 linux3
 linux4 linux4
 linux5 linux5
 linux6 linux6
+>errno  to_errno
 sys-linux-read sys_linux_read
 sys-linux-write sys_linux_write
 sys-linux-open sys_linux_open
