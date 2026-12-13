@@ -6,7 +6,7 @@
         nip 63 emit space up.r cr
         -1 exit
     then
-dup ['] exit = if drop 87 emit space (string-word) exit type cr drop 1 exit then
+dup ['] exit = if drop 87 emit space s" exit" type cr drop 1 exit then
 dup ['] (push) = if drop 80 emit space cell+ @ .p cr 2 cells 2 cells 0 exit then
 dup ['] (str) = if drop
     34 emit space

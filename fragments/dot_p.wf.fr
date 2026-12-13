@@ -3,7 +3,7 @@
     dup ['] forth-wordlist here within if
         dup closest-word dup rot swap -
         dup 16 < if
-            swap (string-word) name: type name>string type
+            swap s" name:" type name>string type
         else
             16 - swap name>string type
         then

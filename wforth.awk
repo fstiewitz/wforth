@@ -137,11 +137,24 @@ function compile() {
             add_line(cmd["put-cell"] " sys_does")
             add_line(cmd["put-cell"] " exit")
             add_line(".does" doesno++ ":")
-        } else if($(i)=="(string-word)") {
+        } else if($(i)=="s\"") {
+            ostr = ""
+            for(j=i+1; j <= NF; ++j) {
+                wstr = $(j)
+                if(substr(wstr, length(wstr)) == "\"") {
+                    wstr = substr(wstr, 1, length(wstr)-1)
+                    if(ostr == "") ostr = wstr
+                    else ostr = ostr " " wstr
+                    break
+                }
+                if(ostr == "") ostr = wstr
+                else ostr = ostr " " wstr
+            }
+            i = j
             add_line(cmd["put-cell"] " sys_str")
-            add_line(cmd["put-cell"] " " length($(i+1)))
-            for(j=0;j<length($(i+1));j+=cmd["cell-size"]) {
-                ss = substr($(i+1),1+j,cmd["cell-size"])
+            add_line(cmd["put-cell"] " " length(ostr))
+            for(j=0;j<length(ostr);j+=cmd["cell-size"]) {
+                ss = substr(ostr,1+j,cmd["cell-size"])
                 pad = ""
                 if(length(ss)%cmd["cell-size"]) {
                     for(k=0;k<cmd["cell-size"]-length(ss)%cmd["cell-size"];++k) {
@@ -150,7 +163,6 @@ function compile() {
                 }
                 add_line(".ascii \"" ss pad "\"")
             }
-            i = i + 1
         } else if(match($(i), /^-?[0-9]+$/)) {
             add_line(cmd["put-cell"] " sys_push")
             add_line(cmd["put-cell"] " " $(i))
