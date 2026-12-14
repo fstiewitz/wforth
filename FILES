@@ -95,11 +95,16 @@ fragments/c_comma.wf.fr
 fragments/c_string.wf.fr
 fragments/case.wf.fr
 fragments/catch.wf.fr
+fragments/catch__tools.wf.fr
+fragments/catch_trace.wf.fr
 fragments/cell_plus.wf.fr
 fragments/char.wf.fr
 fragments/char_plus.wf.fr
 fragments/chars.wf.fr
 fragments/close_file.wf.fr
+fragments/closest_word.wf.fr
+fragments/closest_word__search.wf.fr
+fragments/closest_word_in_list.wf.fr
 fragments/cmove.wf.fr
 fragments/cmove_to.wf.fr
 fragments/colon.wf.fr
@@ -127,6 +132,7 @@ fragments/d_zero_equal.wf.fr
 fragments/d_zero_less_than.wf.fr
 fragments/dabs.wf.fr
 fragments/decimal.wf.fr
+fragments/decompile.wf.fr
 fragments/defer.wf.fr
 fragments/defer_fetch.wf.fr
 fragments/defer_store.wf.fr
@@ -139,6 +145,7 @@ fragments/do.wf.fr
 fragments/does_to.wf.fr
 fragments/dot.wf.fr
 fragments/dot_comment.wf.fr
+fragments/dot_p.wf.fr
 fragments/dot_r.wf.fr
 fragments/dot_s.wf.fr
 fragments/dot_string.wf.fr
@@ -206,6 +213,7 @@ fragments/only.wf.fr
 fragments/open_file.wf.fr
 fragments/order.wf.fr
 fragments/over.wf.fr
+fragments/p_dot_r.wf.fr
 fragments/pad.wf.fr
 fragments/parse_name.wf.fr
 fragments/plus_loop.wf.fr
@@ -302,6 +310,7 @@ fragments/save_input.wf.fr
 fragments/search_order.wf.fr
 fragments/search_order__search.wf.fr
 fragments/search_wordlist.wf.fr
+fragments/see.wf.fr
 fragments/semi_colon.wf.fr
 fragments/set_current.wf.fr
 fragments/set_order.wf.fr
@@ -318,10 +327,12 @@ fragments/star_slash.wf.fr
 fragments/state.wf.fr
 fragments/synonym.wf.fr
 fragments/sys_abort_msg.wf.fr
+fragments/sys_catch.wf.fr
 fragments/sys_create.wf.fr
 fragments/sys_current.wf.fr
 fragments/sys_does.wf.fr
 fragments/sys_doloop.wf.fr
+fragments/sys_errno.wf.fr
 fragments/sys_finish.wf.fr
 fragments/sys_handler.wf.fr
 fragments/sys_leave.wf.fr
@@ -698,20 +709,25 @@ fragments/sys_po.wf.fr
 fragments/sys_required.wf.fr
 fragments/sys_s_backslash_quote.wf.fr
 fragments/sys_s_string.wf.fr
+fragments/sys_see.wf.fr
 fragments/sys_sign.wf.fr
 fragments/sys_source_id.wf.fr
 fragments/sys_str.wf.fr
+fragments/sys_throw.wf.fr
+fragments/sys_trace.wf.fr
 fragments/sys_value1.wf.fr
 fragments/sys_value2.wf.fr
 fragments/sys_word.wf.fr
 fragments/sys_wordlists.wf.fr
 fragments/then.wf.fr
 fragments/throw.wf.fr
+fragments/throw__tools.wf.fr
 fragments/tick.wf.fr
 fragments/to.wf.fr
 fragments/to__double.wf.fr
 fragments/to_body.wf.fr
 fragments/to_cstr.wf.fr
+fragments/to_errno.wf.fr
 fragments/to_in.wf.fr
 fragments/to_number.wf.fr
 fragments/traverse_wordlist.wf.fr
@@ -794,6 +810,7 @@ fragments/unimplemented/xor.wf.S
 fragments/unloop.wf.fr
 fragments/until.wf.fr
 fragments/unused.wf.fr
+fragments/up_dot_r.wf.fr
 fragments/value.wf.fr
 fragments/value__double.wf.fr
 fragments/variable.wf.fr
@@ -912,6 +929,7 @@ fragments/x86_64/maxtext/sys_loop.wf.S
 fragments/x86_64/maxtext/sys_parse_name.wf.S
 fragments/x86_64/maxtext/sys_plus_loop.wf.S
 fragments/x86_64/maxtext/then.wf.S
+fragments/x86_64/maxtext/throw.wf.S
 fragments/x86_64/maxtext/to_body.wf.S
 fragments/x86_64/maxtext/to_in.wf.S
 fragments/x86_64/maxtext/two_drop.wf.S
@@ -961,7 +979,6 @@ fragments/x86_64/sys_push.wf.S
 fragments/x86_64/sys_quit.wf.S
 fragments/x86_64/sys_refs.wf.S
 fragments/x86_64/sys_variable.wf.S
-fragments/x86_64/throw.wf.S
 fragments/x86_64/to_r.wf.S
 fragments/x86_64/true.wf.S
 fragments/x86_64/two_rot.wf.S
@@ -992,7 +1009,6 @@ lists/memory.txt
 lists/search.txt
 lists/string.txt
 lists/tools.txt
-see.fth
 stat_offsets.c
 table.json
 test.exp64
@@ -1035,6 +1051,7 @@ test/src/searchordertest.fth
 test/src/stringtest.fth
 test/src/tester.fr
 test/src/toolstest.fth
+test/src/trace.fth
 test/src/ttester.fs
 test/src/utilities.fth
 wforth.awk

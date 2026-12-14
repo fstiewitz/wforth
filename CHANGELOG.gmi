@@ -1,4 +1,7 @@
 # wforth changelog
+## 0.0.5 - stack traces
+- top-level exception handler prints a stack trace
+- added 'see'
 ## 0.0.4 - tools
 - added 'tools' word list
 - updated word format
